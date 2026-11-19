@@ -22,7 +22,7 @@ classifiers = [
     "Intended Audience :: Developers",
     "Intended Audience :: Science/Research",
     "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
-    "Operating System :: POSIX :: Linux",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
@@ -38,6 +38,7 @@ dependencies = [
 build = { script = "build_native.py", generate-setup-file = false }
 packages = [{include = "prama", from = "src"}]
 include = [
+    {path = "build_backend.py", format = "sdist"},
     {path = "build_native.py", format = "sdist"},
     {path = "src/prama/native", format = "sdist"},
     {path = "src/prama/lib/libsclite.so", format = ["wheel"]},
@@ -58,4 +59,5 @@ pythonpath = ["."]
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
-build-backend = "poetry.core.masonry.api"
+build-backend = "build_backend"
+backend-path = ["."]

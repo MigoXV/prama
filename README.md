@@ -17,8 +17,8 @@
 
 - Python `>=3.10, <3.13`
 - NumPy `>=1.26.4`（随包自动安装，仓库的 Poetry 环境锁定为 `1.26.4`）
-- Linux 环境
-- Poetry
+- 原生后端使用 Linux。通用 wheel 可在支持该 Python 和 NumPy 版本的平台使用。
+- 从源码开发使用 Poetry。
 
 安装依赖：
 
@@ -199,12 +199,30 @@ with ScliteClient() as client:
         print(result.report_text())
 ```
 
+直接传入 TRN 文件或文本时，每条记录都需要以换行符结束。SCLITE 会忽略末尾未换行的记录。高层 `Evaluator` 会自动补齐记录换行。
+
 动态库查找顺序：
 
 1. `ScliteClient(lib_path=...)` 显式传入的路径。
 2. 环境变量 `SCLITE_LIB_PATH`。
 3. 包内 `prama/lib/libsclite.so`。
 4. 系统库搜索结果。
+
+## 对齐后端
+
+`Evaluator()` 和 `ScliteClient()` 默认使用 `backend="auto"`。自动发现的动态库无法加载或缺少必要符号时，客户端使用 Python 对齐，并通过 `prama.sclite` logger 记录 WARNING，说明失败原因。同一进程内相同原因只记录一次。仅缺少流式接口的旧库仍可执行原生批量评分，流式操作会自动切换。
+
+```python
+from prama.evaluator import Evaluator
+
+with Evaluator(backend="python") as evaluator:
+    result = evaluator.get_wer(["hello world"], ["hello word"])
+    print(result.wer)  # 50.0
+```
+
+`backend="native"` 和显式 `lib_path` 都要求成功加载原生库。`backend="python"` 可用于直接选择 Python，此时无需提供库路径。`ScliteClient.backend` 显示批量操作选用的后端。输入格式、选项或评分错误会直接传给调用者。
+
+Python 后端支持下文列出的格式和选项，沿用已有的结果和流式事件类型。普通文本使用精确带状动态规划，备选词、词权重和时间对齐使用词图。超过内存保护阈值时抛出 `ScliteError`。两种后端的报告排版可以不同，程序读取数值和逐词路径时可使用 `summary()`、`tokens()` 等结构化接口。
 
 ## 开发说明
 
@@ -227,14 +245,14 @@ poetry run python build_native.py  # 开发环境编译
 poetry build                      # 生成 sdist，并重新编译 C 库生成 wheel
 ```
 
-`dist/` 中的 wheel 包含 Python 代码和原生动态库，安装后可以直接使用，运行时不需要编译器，也不会从其他项目复制动态库：
+在已安装 Python `build` 前端的环境中，以下命令从同一份源码构建平台 wheel 和通用 wheel。
 
 ```bash
-# 将下面的文件名替换为实际生成的 wheel 文件名
-poetry add ./dist/prama-0.1.0a1-cp310-cp310-linux_x86_64.whl
+python -m build --wheel
+python -m build --wheel -Cprama-backend=python
 ```
 
-wheel 对应构建时的 Python、Linux 架构和系统运行库，不能跨操作系统使用。需要其他 Python 版本或系统环境时，从 sdist 在目标环境运行 `poetry build`。源码包包含完整原生源码和构建脚本。
+平台 wheel 包含重新编译的 `libsclite.so`，通用 `py3-none-any.whl` 包含 Python 后端。两者在同一版本下可用时，pip 优先选择与当前解释器和平台匹配的原生 wheel，其他平台选择通用 wheel。通用 wheel 的构建和安装均无需 C 编译器。
 
 ## 逐条读取评测结果
 
