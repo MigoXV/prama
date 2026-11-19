@@ -10,6 +10,7 @@ import random
 import re
 import subprocess
 import tempfile
+from xml.etree import ElementTree
 
 from prama.sclite import IdType, ScliteClient, ScliteOptions
 
@@ -27,8 +28,8 @@ def normalize(report: str) -> str:
     return report
 
 
-def snapshot(result):
-    return {
+def snapshot(result, *, reports=True):
+    data = {
         "summary": asdict(result.summary()),
         "groups": [asdict(g) for g in result.groups()],
         "utterances": [
@@ -41,11 +42,26 @@ def snapshot(result):
             ]
             for g in range(len(result.groups()))
         ],
-        "reports": {
+    }
+    if reports:
+        data["reports"] = {
             name: normalize(result.report_text(name))
             for name in ("sys", "raw", "pra", "prf", "sgml")
-        },
-    }
+        }
+    return data
+
+
+def compare_sgml(native, portable):
+    # SCTK permits literal '<' in label attributes. Read its PATH lines as SGML;
+    # the Python writer escapes these values and can be read with an XML parser.
+    original = re.findall(
+        r"^<PATH ([^\n]*)>\n(.*?)\n?</PATH>", native, re.MULTILINE | re.DOTALL
+    )
+    paths = ElementTree.fromstring(portable).findall("./SPEAKER/PATH")
+    assert len(paths) == len(original)
+    for path, (header, tokens) in zip(paths, original):
+        assert path.attrib == dict(re.findall(r'(\w+)="([^"]*)"', header))
+        assert (path.text or "").strip() == tokens.strip(), path.get("id")
 
 
 def check_case(
@@ -61,8 +77,19 @@ def check_case(
 ):
     options = options or ScliteOptions(id_type=IdType.SPU_ID, encoding="UTF-8")
     kwargs = dict(ref_format=ref_format, hyp_format=hyp_format, options=options)
-    with ScliteClient() as client, client.align_texts(ref, hyp, **kwargs) as result:
+    with (
+        ScliteClient(backend="native") as client,
+        client.align_texts(ref, hyp, **kwargs) as result,
+    ):
         expected = snapshot(result)
+    with (
+        ScliteClient(backend="python") as client,
+        client.align_texts(ref, hyp, **kwargs) as result,
+    ):
+        assert snapshot(result, reports=False) == {
+            k: v for k, v in expected.items() if k != "reports"
+        }, "Python backend differs from native alignment"
+        compare_sgml(expected["reports"]["sgml"], result.report_text("sgml"))
     with (
         ScliteClient() as client,
         client.iter_align_texts(ref, hyp, **kwargs) as stream,

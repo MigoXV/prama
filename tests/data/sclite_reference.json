@@ -1,0 +1,4369 @@
+{
+  "source": "Prama 0.1.1 bundled native SCLITE, UTF-8 generic, default options; captured before removing native dependency",
+  "cases": [
+    {
+      "reference": "a a a",
+      "hypothesis": "a a a"
+    },
+    {
+      "reference": "a a a",
+      "hypothesis": "a a b"
+    },
+    {
+      "reference": "a a a",
+      "hypothesis": "a b a"
+    },
+    {
+      "reference": "a a a",
+      "hypothesis": "a b b"
+    },
+    {
+      "reference": "a a a",
+      "hypothesis": "b a a"
+    },
+    {
+      "reference": "a a a",
+      "hypothesis": "b a b"
+    },
+    {
+      "reference": "a a a",
+      "hypothesis": "b b a"
+    },
+    {
+      "reference": "a a a",
+      "hypothesis": "b b b"
+    },
+    {
+      "reference": "a a b",
+      "hypothesis": "a a a"
+    },
+    {
+      "reference": "a a b",
+      "hypothesis": "a a b"
+    },
+    {
+      "reference": "a a b",
+      "hypothesis": "a b a"
+    },
+    {
+      "reference": "a a b",
+      "hypothesis": "a b b"
+    },
+    {
+      "reference": "a a b",
+      "hypothesis": "b a a"
+    },
+    {
+      "reference": "a a b",
+      "hypothesis": "b a b"
+    },
+    {
+      "reference": "a a b",
+      "hypothesis": "b b a"
+    },
+    {
+      "reference": "a a b",
+      "hypothesis": "b b b"
+    },
+    {
+      "reference": "a b a",
+      "hypothesis": "a a a"
+    },
+    {
+      "reference": "a b a",
+      "hypothesis": "a a b"
+    },
+    {
+      "reference": "a b a",
+      "hypothesis": "a b a"
+    },
+    {
+      "reference": "a b a",
+      "hypothesis": "a b b"
+    },
+    {
+      "reference": "a b a",
+      "hypothesis": "b a a"
+    },
+    {
+      "reference": "a b a",
+      "hypothesis": "b a b"
+    },
+    {
+      "reference": "a b a",
+      "hypothesis": "b b a"
+    },
+    {
+      "reference": "a b a",
+      "hypothesis": "b b b"
+    },
+    {
+      "reference": "a b b",
+      "hypothesis": "a a a"
+    },
+    {
+      "reference": "a b b",
+      "hypothesis": "a a b"
+    },
+    {
+      "reference": "a b b",
+      "hypothesis": "a b a"
+    },
+    {
+      "reference": "a b b",
+      "hypothesis": "a b b"
+    },
+    {
+      "reference": "a b b",
+      "hypothesis": "b a a"
+    },
+    {
+      "reference": "a b b",
+      "hypothesis": "b a b"
+    },
+    {
+      "reference": "a b b",
+      "hypothesis": "b b a"
+    },
+    {
+      "reference": "a b b",
+      "hypothesis": "b b b"
+    },
+    {
+      "reference": "b a a",
+      "hypothesis": "a a a"
+    },
+    {
+      "reference": "b a a",
+      "hypothesis": "a a b"
+    },
+    {
+      "reference": "b a a",
+      "hypothesis": "a b a"
+    },
+    {
+      "reference": "b a a",
+      "hypothesis": "a b b"
+    },
+    {
+      "reference": "b a a",
+      "hypothesis": "b a a"
+    },
+    {
+      "reference": "b a a",
+      "hypothesis": "b a b"
+    },
+    {
+      "reference": "b a a",
+      "hypothesis": "b b a"
+    },
+    {
+      "reference": "b a a",
+      "hypothesis": "b b b"
+    },
+    {
+      "reference": "b a b",
+      "hypothesis": "a a a"
+    },
+    {
+      "reference": "b a b",
+      "hypothesis": "a a b"
+    },
+    {
+      "reference": "b a b",
+      "hypothesis": "a b a"
+    },
+    {
+      "reference": "b a b",
+      "hypothesis": "a b b"
+    },
+    {
+      "reference": "b a b",
+      "hypothesis": "b a a"
+    },
+    {
+      "reference": "b a b",
+      "hypothesis": "b a b"
+    },
+    {
+      "reference": "b a b",
+      "hypothesis": "b b a"
+    },
+    {
+      "reference": "b a b",
+      "hypothesis": "b b b"
+    },
+    {
+      "reference": "b b a",
+      "hypothesis": "a a a"
+    },
+    {
+      "reference": "b b a",
+      "hypothesis": "a a b"
+    },
+    {
+      "reference": "b b a",
+      "hypothesis": "a b a"
+    },
+    {
+      "reference": "b b a",
+      "hypothesis": "a b b"
+    },
+    {
+      "reference": "b b a",
+      "hypothesis": "b a a"
+    },
+    {
+      "reference": "b b a",
+      "hypothesis": "b a b"
+    },
+    {
+      "reference": "b b a",
+      "hypothesis": "b b a"
+    },
+    {
+      "reference": "b b a",
+      "hypothesis": "b b b"
+    },
+    {
+      "reference": "b b b",
+      "hypothesis": "a a a"
+    },
+    {
+      "reference": "b b b",
+      "hypothesis": "a a b"
+    },
+    {
+      "reference": "b b b",
+      "hypothesis": "a b a"
+    },
+    {
+      "reference": "b b b",
+      "hypothesis": "a b b"
+    },
+    {
+      "reference": "b b b",
+      "hypothesis": "b a a"
+    },
+    {
+      "reference": "b b b",
+      "hypothesis": "b a b"
+    },
+    {
+      "reference": "b b b",
+      "hypothesis": "b b a"
+    },
+    {
+      "reference": "b b b",
+      "hypothesis": "b b b"
+    },
+    {
+      "reference": "b A 你",
+      "hypothesis": "<eps> 你 好 ä 你 ä b"
+    },
+    {
+      "reference": "(noise) Ä ä @ 你 你 Ä <eps> 你",
+      "hypothesis": "你 好 a @ 你 (noise) 42"
+    },
+    {
+      "reference": "你 你 (noise) <eps> 好 <eps> 42 42 Ä",
+      "hypothesis": "你 (noise)"
+    },
+    {
+      "reference": "b 42 <eps> @ 你 你 ä",
+      "hypothesis": "42 42 42 42 你 b 好 @"
+    },
+    {
+      "reference": "Ä Ä (noise) 42 @ b (noise)",
+      "hypothesis": "42"
+    },
+    {
+      "reference": "b A 你 A (noise) b 好",
+      "hypothesis": "好 b @ 42 a <eps> b b Ä"
+    },
+    {
+      "reference": "a <eps> ä <eps> a <eps> 你",
+      "hypothesis": "42 <eps> ä ä ä Ä"
+    },
+    {
+      "reference": "b Ä @ Ä",
+      "hypothesis": "42 Ä b 好"
+    },
+    {
+      "reference": "Ä @ 42 @ 你 a ä (noise) Ä",
+      "hypothesis": "@ b"
+    },
+    {
+      "reference": "a 好 <eps> @ (noise) A",
+      "hypothesis": "ä A 42 (noise) 好 A"
+    },
+    {
+      "reference": "<eps>",
+      "hypothesis": "好 你 b b (noise) A"
+    },
+    {
+      "reference": "Ä 好",
+      "hypothesis": "Ä <eps> 42 <eps>"
+    },
+    {
+      "reference": "(noise) ä ä @",
+      "hypothesis": "Ä (noise)"
+    },
+    {
+      "reference": "A 42 (noise) 42",
+      "hypothesis": "Ä ä (noise) 42 a (noise) @ 你"
+    },
+    {
+      "reference": "a A Ä (noise)",
+      "hypothesis": "a 你 42 (noise) 好 @ 你 (noise) 好"
+    },
+    {
+      "reference": "A @ 42 你 b 42 你 好 a",
+      "hypothesis": "(noise) 好 a A Ä (noise) (noise) <eps> 你"
+    },
+    {
+      "reference": "<eps> 你 b @ @ 你 A ä ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "42 你 a (noise) 42 你 Ä 好",
+      "hypothesis": "A b A <eps>"
+    },
+    {
+      "reference": "42 ä A a (noise) a @ @ A",
+      "hypothesis": "42"
+    },
+    {
+      "reference": "好 你 a a 好",
+      "hypothesis": "好 A 你 @ 你"
+    },
+    {
+      "reference": "@ <eps> 好 <eps>",
+      "hypothesis": ""
+    },
+    {
+      "reference": "b",
+      "hypothesis": "@ a (noise) (noise) 好"
+    },
+    {
+      "reference": "好 <eps> ä ä 好 你 @ 你 42",
+      "hypothesis": "A Ä Ä 好 b @"
+    },
+    {
+      "reference": "42 你 好 你",
+      "hypothesis": "你 ä"
+    },
+    {
+      "reference": "Ä @ 42 你 <eps> (noise)",
+      "hypothesis": "Ä (noise) (noise)"
+    },
+    {
+      "reference": "42",
+      "hypothesis": "ä"
+    },
+    {
+      "reference": "a Ä Ä ä ä a",
+      "hypothesis": "(noise) @ ä 42 ä 你 @ (noise) Ä"
+    },
+    {
+      "reference": "A ä (noise) Ä a a Ä 42 好",
+      "hypothesis": "A (noise) 42 A"
+    },
+    {
+      "reference": "(noise) (noise) 好 a a ä",
+      "hypothesis": "Ä 好 @ b ä ä"
+    },
+    {
+      "reference": "<eps> 好 @",
+      "hypothesis": "ä A 你"
+    },
+    {
+      "reference": "A 好",
+      "hypothesis": "你 ä a a <eps> @ <eps> b @"
+    },
+    {
+      "reference": "a",
+      "hypothesis": "@ ä"
+    },
+    {
+      "reference": "<eps> ä",
+      "hypothesis": "你 A 你 b <eps> A @ 42 ä"
+    },
+    {
+      "reference": "ä 好 42 <eps> a a 42 你",
+      "hypothesis": ""
+    },
+    {
+      "reference": "<eps> b Ä @ b",
+      "hypothesis": ""
+    },
+    {
+      "reference": "b",
+      "hypothesis": "你 好 @ b 好"
+    },
+    {
+      "reference": "Ä a 42 A a",
+      "hypothesis": "你 (noise)"
+    },
+    {
+      "reference": "你 a 42 ä <eps> A",
+      "hypothesis": "A"
+    },
+    {
+      "reference": "42 (noise)",
+      "hypothesis": "<eps> (noise) a Ä"
+    },
+    {
+      "reference": "好 A 你 b (noise) 42 42 (noise) a",
+      "hypothesis": "好 好 @ 42 <eps> @ 42 好"
+    },
+    {
+      "reference": "<eps> (noise) 好 ä A A",
+      "hypothesis": "42 好"
+    },
+    {
+      "reference": "<eps> 42 好 @ b @ 好 @ a",
+      "hypothesis": "42"
+    },
+    {
+      "reference": "a A A <eps> (noise) @ 好",
+      "hypothesis": ""
+    },
+    {
+      "reference": "你 @ <eps> (noise) @ Ä",
+      "hypothesis": "<eps> ä ä 你 好 a A ä A"
+    },
+    {
+      "reference": "@ (noise) b ä 你 @ A 你",
+      "hypothesis": "Ä <eps> <eps> a a"
+    },
+    {
+      "reference": "42 好 Ä 42 <eps> @ A ä",
+      "hypothesis": "42 42 ä 好 a b <eps>"
+    },
+    {
+      "reference": "(noise) 你 <eps>",
+      "hypothesis": "(noise) @ a b 你 @ ä"
+    },
+    {
+      "reference": "b a 你 (noise) ä",
+      "hypothesis": "@ Ä a b ä Ä ä"
+    },
+    {
+      "reference": "@",
+      "hypothesis": ""
+    },
+    {
+      "reference": "A ä 你 好 <eps> ä Ä",
+      "hypothesis": "A 你 42 好"
+    },
+    {
+      "reference": "ä 好 你 b a a <eps>",
+      "hypothesis": "a <eps> Ä (noise) 好 b"
+    },
+    {
+      "reference": "a a",
+      "hypothesis": "你 42 a Ä 42 ä A A <eps>"
+    },
+    {
+      "reference": "<eps> (noise) A 你 你 ä a",
+      "hypothesis": "42 好 42 A (noise) Ä @ 42"
+    },
+    {
+      "reference": "a 42 42 好",
+      "hypothesis": "A b b <eps>"
+    },
+    {
+      "reference": "b",
+      "hypothesis": "a a b @"
+    },
+    {
+      "reference": "42 (noise) b (noise) 你 (noise) A ä",
+      "hypothesis": "b"
+    },
+    {
+      "reference": "好 b 42 42 A ä a A",
+      "hypothesis": "42 A <eps> b 42"
+    },
+    {
+      "reference": "b",
+      "hypothesis": "a 好 a @ @ a"
+    },
+    {
+      "reference": "@ ä ä",
+      "hypothesis": "@ 42 @ @ 好 42 42 @ <eps>"
+    },
+    {
+      "reference": "ä 你 @ <eps> a A",
+      "hypothesis": "a"
+    },
+    {
+      "reference": "ä a 你 <eps> 好 a 好 你 @",
+      "hypothesis": "b 42 ä"
+    },
+    {
+      "reference": "你 (noise) 你 A 你 (noise) a",
+      "hypothesis": ""
+    },
+    {
+      "reference": "(noise) (noise)",
+      "hypothesis": "Ä a"
+    },
+    {
+      "reference": "Ä a ä A ä",
+      "hypothesis": "42 好 好 <eps> (noise) @ 42 你"
+    },
+    {
+      "reference": "a 好 (noise) (noise) @ b 42 <eps> (noise)",
+      "hypothesis": "好 你 (noise) ä @"
+    },
+    {
+      "reference": "好 Ä b Ä 好 @ 你 @ ä",
+      "hypothesis": "Ä <eps> <eps> 42 好 a (noise)"
+    },
+    {
+      "reference": "42 @",
+      "hypothesis": "Ä (noise) ä"
+    },
+    {
+      "reference": "Ä 你 ä b 好 A <eps> Ä b",
+      "hypothesis": "你 好 好 a (noise) 42 A Ä"
+    },
+    {
+      "reference": "ä (noise) b ä",
+      "hypothesis": "ä"
+    },
+    {
+      "reference": "b b",
+      "hypothesis": "A (noise)"
+    },
+    {
+      "reference": "<eps> 好 @ <eps> Ä Ä A b Ä",
+      "hypothesis": "Ä (noise) b 你 b ä b b @"
+    },
+    {
+      "reference": "(noise) @ a <eps>",
+      "hypothesis": "ä (noise) 42 @ b"
+    },
+    {
+      "reference": "好 Ä <eps> 好 <eps>",
+      "hypothesis": "<eps> 好 <eps> A Ä Ä"
+    },
+    {
+      "reference": "@ ä a a 你 好 (noise) A",
+      "hypothesis": "b a b b 你"
+    },
+    {
+      "reference": "A 你 <eps> Ä (noise)",
+      "hypothesis": "A 好 你 b A <eps> Ä b 好"
+    },
+    {
+      "reference": "(noise)",
+      "hypothesis": "Ä 42 好 你 42 Ä"
+    },
+    {
+      "reference": "你 (noise) @ <eps> A a",
+      "hypothesis": "42 A 你 (noise) @"
+    },
+    {
+      "reference": "@ a",
+      "hypothesis": "a A"
+    },
+    {
+      "reference": "a",
+      "hypothesis": "ä 你 A 42"
+    },
+    {
+      "reference": "a 你 (noise) <eps> (noise)",
+      "hypothesis": "A (noise) (noise) A A 你 Ä (noise)"
+    },
+    {
+      "reference": "A <eps>",
+      "hypothesis": "<eps> 好 A 42 好 a A 好 42"
+    },
+    {
+      "reference": "好 42",
+      "hypothesis": "好 好 A <eps> @ <eps> 42 (noise)"
+    },
+    {
+      "reference": "(noise) (noise) A",
+      "hypothesis": "好 <eps> 好 Ä A A"
+    },
+    {
+      "reference": "好 ä 好 A b 你 Ä 你",
+      "hypothesis": "<eps>"
+    },
+    {
+      "reference": "Ä 42 a 42 Ä",
+      "hypothesis": "b 你 @ 好 ä ä"
+    },
+    {
+      "reference": "a A (noise) (noise) a b a b ä",
+      "hypothesis": "42 A <eps> b Ä 你 好 a"
+    },
+    {
+      "reference": "A (noise) Ä <eps> ä",
+      "hypothesis": "42 @ <eps> @ @ a 你"
+    },
+    {
+      "reference": "a <eps> 42 @ <eps>",
+      "hypothesis": "A 你 @ (noise) 好 好 Ä (noise) 好"
+    },
+    {
+      "reference": "42 ä (noise) A",
+      "hypothesis": "(noise) Ä @ 42 ä 你"
+    },
+    {
+      "reference": "a b @ (noise) ä",
+      "hypothesis": "(noise) <eps> b A b @ Ä"
+    },
+    {
+      "reference": "@ Ä (noise) a a <eps> 好 Ä 你",
+      "hypothesis": "好 @ @ ä <eps>"
+    },
+    {
+      "reference": "A <eps> A",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "好 b A (noise) 42 好",
+      "hypothesis": "好 a a 你 42 <eps> Ä A"
+    },
+    {
+      "reference": "好",
+      "hypothesis": "<eps> a A (noise) <eps> A @"
+    },
+    {
+      "reference": "好",
+      "hypothesis": "<eps>"
+    },
+    {
+      "reference": "42 ä Ä b (noise) 你 <eps>",
+      "hypothesis": "Ä (noise)"
+    },
+    {
+      "reference": "你 好 好 <eps> <eps> a <eps> a 42",
+      "hypothesis": "Ä b ä a (noise)"
+    },
+    {
+      "reference": "42 42 @ A b ä <eps>",
+      "hypothesis": "<eps> 42"
+    },
+    {
+      "reference": "@ Ä @ @ ä <eps> ä ä 好",
+      "hypothesis": "@ Ä b 42 @ 你 ä 42 ä"
+    },
+    {
+      "reference": "好 42 好 你",
+      "hypothesis": "@ ä Ä @ A (noise)"
+    },
+    {
+      "reference": "@ <eps>",
+      "hypothesis": "你 @ 好 a"
+    },
+    {
+      "reference": "<eps> (noise)",
+      "hypothesis": "a a @ a"
+    },
+    {
+      "reference": "好 (noise) 你 ä",
+      "hypothesis": "42 42 (noise) ä ä A A (noise)"
+    },
+    {
+      "reference": "@ A A Ä 好 <eps> (noise) @",
+      "hypothesis": "@ Ä a Ä"
+    },
+    {
+      "reference": "你 @ a @ a 42 42 @ (noise)",
+      "hypothesis": ""
+    },
+    {
+      "reference": "<eps> <eps>",
+      "hypothesis": "Ä Ä"
+    },
+    {
+      "reference": "A Ä",
+      "hypothesis": "(noise) b A ä a 你"
+    },
+    {
+      "reference": "A",
+      "hypothesis": "42"
+    },
+    {
+      "reference": "@ 42 42 ä 你",
+      "hypothesis": "ä <eps> 好 ä 好 你"
+    },
+    {
+      "reference": "ä @",
+      "hypothesis": "Ä @ @"
+    },
+    {
+      "reference": "@ 好 <eps> <eps> 好 @ 你 a A",
+      "hypothesis": "Ä Ä"
+    },
+    {
+      "reference": "42 42 ä 42 A b 你",
+      "hypothesis": "<eps> 好 你 A ä @ b 42 b"
+    },
+    {
+      "reference": "@ a",
+      "hypothesis": "Ä b (noise) Ä ä ä <eps> ä (noise)"
+    },
+    {
+      "reference": "@",
+      "hypothesis": "a 42 ä 好 42 (noise) (noise) (noise) 好"
+    },
+    {
+      "reference": "<eps>",
+      "hypothesis": "42 A 你 A (noise) @ @ 你"
+    },
+    {
+      "reference": "a ä",
+      "hypothesis": "你 <eps> Ä"
+    },
+    {
+      "reference": "<eps>",
+      "hypothesis": "ä Ä b"
+    },
+    {
+      "reference": "ä a b (noise) (noise) b <eps>",
+      "hypothesis": "ä"
+    },
+    {
+      "reference": "b (noise) Ä 好 好 (noise) @ A",
+      "hypothesis": "Ä A 好 (noise)"
+    },
+    {
+      "reference": "b a <eps> ä 42 a b (noise)",
+      "hypothesis": "Ä A 你 @ 42 你 你 你 42"
+    },
+    {
+      "reference": "a 你 你 b ä Ä A <eps> <eps>",
+      "hypothesis": "你 <eps> A @"
+    },
+    {
+      "reference": "好 ä a (noise) 你",
+      "hypothesis": "@ 42 A a A"
+    },
+    {
+      "reference": "(noise) ä A (noise) A",
+      "hypothesis": "42"
+    },
+    {
+      "reference": "你 好 Ä <eps> A @ A (noise)",
+      "hypothesis": "你 (noise) b (noise) Ä 你 a ä 好"
+    },
+    {
+      "reference": "b 你 (noise) b A b",
+      "hypothesis": "好 (noise)"
+    },
+    {
+      "reference": "b (noise) Ä A 42",
+      "hypothesis": "你 A Ä"
+    },
+    {
+      "reference": "b",
+      "hypothesis": "b (noise) Ä"
+    },
+    {
+      "reference": "<eps> a 你 @ Ä 好 <eps> A <eps>",
+      "hypothesis": "42 ä <eps> <eps> 42 A 42 ä"
+    },
+    {
+      "reference": "@ b ä ä a",
+      "hypothesis": "b a <eps>"
+    },
+    {
+      "reference": "好 Ä b A a @",
+      "hypothesis": "ä A ä ä (noise)"
+    },
+    {
+      "reference": "@ a @ @ 好 b <eps> Ä",
+      "hypothesis": "你 ä a"
+    },
+    {
+      "reference": "b a ä 42",
+      "hypothesis": "(noise) ä <eps> A A"
+    },
+    {
+      "reference": "(noise)",
+      "hypothesis": "<eps> a"
+    },
+    {
+      "reference": "ä 你",
+      "hypothesis": "你 b (noise) ä Ä 好 42 你 ä"
+    },
+    {
+      "reference": "你 42 <eps> 你 a 42 A",
+      "hypothesis": "好 42 A"
+    },
+    {
+      "reference": "b Ä 42 @ ä @ <eps> a",
+      "hypothesis": "<eps> ä Ä ä ä b @ a ä"
+    },
+    {
+      "reference": "<eps> @ (noise)",
+      "hypothesis": "b 42 @ b (noise) 你 A 你"
+    },
+    {
+      "reference": "(noise) 好 a A (noise) Ä 42",
+      "hypothesis": "Ä Ä A a A 你"
+    },
+    {
+      "reference": "<eps> Ä",
+      "hypothesis": "ä 你 b <eps> <eps> 好 A"
+    },
+    {
+      "reference": "好 @ b 你 <eps>",
+      "hypothesis": "b (noise) 42 Ä"
+    },
+    {
+      "reference": "好 你 好 Ä Ä",
+      "hypothesis": "好 a 42 Ä Ä <eps> Ä A"
+    },
+    {
+      "reference": "A A <eps> (noise)",
+      "hypothesis": "a <eps> 好 42 42 好 你"
+    },
+    {
+      "reference": "<eps> 42",
+      "hypothesis": "42 ä 你 Ä"
+    },
+    {
+      "reference": "ä 42 42 你 ä 好 a",
+      "hypothesis": "(noise) 你 42 <eps>"
+    },
+    {
+      "reference": "你 42",
+      "hypothesis": ""
+    },
+    {
+      "reference": "ä ä a 好 b <eps> 你 a 42",
+      "hypothesis": "a A b A <eps> b b"
+    },
+    {
+      "reference": "你 Ä ä ä 42 ä",
+      "hypothesis": "42 @"
+    },
+    {
+      "reference": "a",
+      "hypothesis": "b ä 好"
+    },
+    {
+      "reference": "ä A (noise) <eps>",
+      "hypothesis": ""
+    },
+    {
+      "reference": "42 (noise) A (noise) 42 (noise) 好 好",
+      "hypothesis": "@ (noise)"
+    },
+    {
+      "reference": "a A 42 42 @",
+      "hypothesis": "好 @ (noise)"
+    },
+    {
+      "reference": "@ ä b 你 (noise) (noise) 42 <eps> 你",
+      "hypothesis": "好 (noise) 42 你 A"
+    },
+    {
+      "reference": "42 (noise) ä A Ä <eps> ä A 好",
+      "hypothesis": "42 A b 42 A (noise) Ä Ä A"
+    },
+    {
+      "reference": "@ @ 好 ä @ (noise) b",
+      "hypothesis": "<eps> b A a @"
+    },
+    {
+      "reference": "42 @ <eps> @ <eps> @ a <eps>",
+      "hypothesis": "<eps> <eps> Ä <eps> a a <eps> 42"
+    },
+    {
+      "reference": "42 ä ä ä ä 好 (noise) A @",
+      "hypothesis": "b b A"
+    },
+    {
+      "reference": "A",
+      "hypothesis": "Ä 好 Ä ä a @ a"
+    },
+    {
+      "reference": "(noise) Ä Ä (noise)",
+      "hypothesis": "42 好 42 b A"
+    },
+    {
+      "reference": "A @",
+      "hypothesis": "<eps> 你 <eps> a (noise) Ä a (noise) 好"
+    },
+    {
+      "reference": "(noise) Ä Ä 你 b ä",
+      "hypothesis": "a 好 (noise) A b a 好"
+    },
+    {
+      "reference": "好 A Ä",
+      "hypothesis": "Ä"
+    },
+    {
+      "reference": "b 你",
+      "hypothesis": "你 42 @ A @ ä"
+    },
+    {
+      "reference": "b (noise) <eps>",
+      "hypothesis": "b b A ä"
+    },
+    {
+      "reference": "好 @ A ä (noise) 好 Ä",
+      "hypothesis": "a 好 A"
+    },
+    {
+      "reference": "ä @ (noise) a <eps>",
+      "hypothesis": "a a a Ä ä a b"
+    },
+    {
+      "reference": "(noise) 好 (noise) ä A 你",
+      "hypothesis": "Ä (noise) a 好 b 42 A"
+    },
+    {
+      "reference": "a",
+      "hypothesis": "Ä 42 好 @ (noise) 好"
+    },
+    {
+      "reference": "@ b <eps>",
+      "hypothesis": "@ ä a a"
+    },
+    {
+      "reference": "<eps> 42",
+      "hypothesis": "好 Ä Ä @"
+    },
+    {
+      "reference": "42 好 你 ä <eps>",
+      "hypothesis": "b ä ä b"
+    },
+    {
+      "reference": "b <eps> 你 (noise) ä @ @ a 42",
+      "hypothesis": "好 ä 你 ä a"
+    },
+    {
+      "reference": "Ä @ @ ä ä",
+      "hypothesis": "@ 你 A 你 好 @ 你 你"
+    },
+    {
+      "reference": "b 42 42 @ @ ä 好",
+      "hypothesis": "你 b b"
+    },
+    {
+      "reference": "a 你 Ä 好 42 你 42",
+      "hypothesis": "@ 42 Ä 42"
+    },
+    {
+      "reference": "(noise) 42 好 a 42 <eps> ä",
+      "hypothesis": "(noise) b b ä b"
+    },
+    {
+      "reference": "Ä Ä <eps> a Ä (noise) 你 a ä",
+      "hypothesis": "好 b A <eps> Ä 好 你"
+    },
+    {
+      "reference": "(noise) 好 a 好 b",
+      "hypothesis": ""
+    },
+    {
+      "reference": "@ @ 42 b @ 你",
+      "hypothesis": "b ä 你 a"
+    },
+    {
+      "reference": "ä b 你",
+      "hypothesis": "b @ 你 <eps> <eps> 好 好 好 A"
+    },
+    {
+      "reference": "<eps> (noise)",
+      "hypothesis": "ä a b 你"
+    },
+    {
+      "reference": "b <eps> 好",
+      "hypothesis": "A (noise) b Ä b 42 你 ä"
+    },
+    {
+      "reference": "A",
+      "hypothesis": "A A @ 好 <eps> 你"
+    },
+    {
+      "reference": "A @ A 42 ä Ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "<eps> Ä @ Ä b a A 好 ä",
+      "hypothesis": "ä ä A Ä A @ @ (noise)"
+    },
+    {
+      "reference": "42 A @ (noise)",
+      "hypothesis": "<eps> Ä 42 a a"
+    },
+    {
+      "reference": "(noise) <eps> 42 你 (noise) ä (noise) 好 你",
+      "hypothesis": "ä 你 你 b a a (noise) b ä"
+    },
+    {
+      "reference": "A",
+      "hypothesis": "你 b A A 你"
+    },
+    {
+      "reference": "(noise) @ 42 A 好 A A a 好",
+      "hypothesis": "b 42 (noise)"
+    },
+    {
+      "reference": "(noise) (noise) b a (noise)",
+      "hypothesis": "42 A"
+    },
+    {
+      "reference": "a <eps> @ a",
+      "hypothesis": ""
+    },
+    {
+      "reference": "42 a 好 (noise) 好 A A",
+      "hypothesis": "Ä @ <eps> <eps> 好 42 A"
+    },
+    {
+      "reference": "b 42 Ä 好 <eps> Ä",
+      "hypothesis": "Ä ä"
+    },
+    {
+      "reference": "你 42 你 你 <eps> ä",
+      "hypothesis": "ä <eps> a 42 ä"
+    },
+    {
+      "reference": "<eps> <eps>",
+      "hypothesis": "好 A Ä"
+    },
+    {
+      "reference": "a",
+      "hypothesis": "你 <eps> Ä b"
+    },
+    {
+      "reference": "ä",
+      "hypothesis": "a 你"
+    },
+    {
+      "reference": "@ <eps> 好 a a <eps> A (noise)",
+      "hypothesis": ""
+    },
+    {
+      "reference": "你 A a a",
+      "hypothesis": ""
+    },
+    {
+      "reference": "42 A ä ä A Ä 你 Ä 好",
+      "hypothesis": "<eps> A Ä (noise) ä 好 42"
+    },
+    {
+      "reference": "好 <eps> Ä 好 42 好",
+      "hypothesis": "好 @ b a"
+    },
+    {
+      "reference": "<eps> 好",
+      "hypothesis": "@ 好 @ b 42"
+    },
+    {
+      "reference": "b",
+      "hypothesis": "a (noise) A Ä ä A b b"
+    },
+    {
+      "reference": "(noise) Ä",
+      "hypothesis": "A (noise) @"
+    },
+    {
+      "reference": "你 b 你",
+      "hypothesis": "好 <eps> a 好 <eps> Ä 42 好 <eps>"
+    },
+    {
+      "reference": "Ä @ 42",
+      "hypothesis": "<eps> 好 你 你"
+    },
+    {
+      "reference": "ä Ä (noise) 42 你 你 b",
+      "hypothesis": "A @ Ä"
+    },
+    {
+      "reference": "b b Ä @ <eps> a b Ä",
+      "hypothesis": "好 a Ä 42"
+    },
+    {
+      "reference": "你 42 a (noise) b Ä",
+      "hypothesis": "<eps> 42 你 A (noise) A"
+    },
+    {
+      "reference": "42 b 好 b",
+      "hypothesis": "(noise) Ä 42 @ Ä (noise) ä <eps>"
+    },
+    {
+      "reference": "ä @ @ <eps> 你 <eps> (noise) Ä a",
+      "hypothesis": "<eps> @ Ä"
+    },
+    {
+      "reference": "(noise) b 42 42 好 42 42 ä b",
+      "hypothesis": "(noise) (noise) b ä"
+    },
+    {
+      "reference": "Ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "ä 42 <eps> A (noise) b",
+      "hypothesis": ""
+    },
+    {
+      "reference": "Ä (noise)",
+      "hypothesis": "42 A Ä A a ä <eps> Ä"
+    },
+    {
+      "reference": "a (noise)",
+      "hypothesis": "<eps> a a A <eps> 好 42 ä"
+    },
+    {
+      "reference": "(noise) (noise) (noise) Ä 好 @",
+      "hypothesis": "ä A"
+    },
+    {
+      "reference": "你 a @",
+      "hypothesis": "<eps> 你 42 a @"
+    },
+    {
+      "reference": "@ @",
+      "hypothesis": "Ä 好 A 好 你 好 好 42"
+    },
+    {
+      "reference": "a 好 (noise) ä 你",
+      "hypothesis": "ä 42 42 a b <eps> Ä 42 A"
+    },
+    {
+      "reference": "(noise)",
+      "hypothesis": "b 好 42 (noise) <eps> 好 好"
+    },
+    {
+      "reference": "42",
+      "hypothesis": "ä ä <eps> <eps>"
+    },
+    {
+      "reference": "好",
+      "hypothesis": "Ä Ä (noise) A @ <eps>"
+    },
+    {
+      "reference": "好 Ä (noise) 你 <eps> 好 Ä a",
+      "hypothesis": "A Ä ä <eps> 你 a 42 @"
+    },
+    {
+      "reference": "<eps> 好 A ä 你",
+      "hypothesis": ""
+    },
+    {
+      "reference": "<eps> <eps> A 好",
+      "hypothesis": "a 你 b"
+    },
+    {
+      "reference": "好 你 ä a",
+      "hypothesis": "(noise) 42 b a 42 a ä"
+    },
+    {
+      "reference": "@ 42 <eps> ä @",
+      "hypothesis": "好 42 <eps> 你 你 a <eps>"
+    },
+    {
+      "reference": "ä b ä ä 好 A A 你 (noise)",
+      "hypothesis": "a b Ä 你 你 <eps>"
+    },
+    {
+      "reference": "@ @",
+      "hypothesis": "A b 你 @ (noise) @ <eps>"
+    },
+    {
+      "reference": "b",
+      "hypothesis": "@ @ 好 (noise) (noise)"
+    },
+    {
+      "reference": "好",
+      "hypothesis": "42 (noise) 42 a a A"
+    },
+    {
+      "reference": "b <eps> b 42 42 @ 好 42",
+      "hypothesis": "你 好 你 A <eps> @"
+    },
+    {
+      "reference": "好 ä 好 42 你 Ä",
+      "hypothesis": "@"
+    },
+    {
+      "reference": "好",
+      "hypothesis": "好 a b"
+    },
+    {
+      "reference": "你 b b @",
+      "hypothesis": "<eps> 42 好 ä ä 好 好 (noise) Ä"
+    },
+    {
+      "reference": "b ä Ä (noise) 42 @ (noise) @ 42",
+      "hypothesis": "Ä 42 A 你"
+    },
+    {
+      "reference": "@ Ä 42 你 A",
+      "hypothesis": "Ä @ Ä 你 好 Ä 好"
+    },
+    {
+      "reference": "A a b b Ä",
+      "hypothesis": "Ä Ä 42 42"
+    },
+    {
+      "reference": "A (noise) <eps> (noise)",
+      "hypothesis": "ä A @ ä"
+    },
+    {
+      "reference": "42 b ä 42",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "<eps>",
+      "hypothesis": "b b <eps> 42 Ä a A"
+    },
+    {
+      "reference": "ä 42 @ 好 A 好 42",
+      "hypothesis": "<eps> <eps>"
+    },
+    {
+      "reference": "ä 你 (noise) Ä a",
+      "hypothesis": "好 Ä 你 b a @"
+    },
+    {
+      "reference": "你",
+      "hypothesis": "(noise) Ä b 好 A"
+    },
+    {
+      "reference": "@ ä a b A A ä",
+      "hypothesis": "A 42 b b b A 你 <eps> a"
+    },
+    {
+      "reference": "<eps> a Ä <eps> ä a b A",
+      "hypothesis": "<eps> 你 42 你 ä A 你 Ä <eps>"
+    },
+    {
+      "reference": "b Ä <eps> a A ä ä ä @",
+      "hypothesis": "@ ä <eps> A A @"
+    },
+    {
+      "reference": "<eps> a @ b @ 你 b a",
+      "hypothesis": ""
+    },
+    {
+      "reference": "b 好 <eps> 42 A",
+      "hypothesis": "42"
+    },
+    {
+      "reference": "b Ä a",
+      "hypothesis": ""
+    },
+    {
+      "reference": "b",
+      "hypothesis": "A"
+    },
+    {
+      "reference": "a Ä 好 42 a (noise) <eps> Ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "(noise) (noise) 你 A",
+      "hypothesis": "(noise) a 42 <eps> ä @ <eps>"
+    },
+    {
+      "reference": "a ä a 42 你 @ (noise) ä",
+      "hypothesis": "42 A 好 42 a A"
+    },
+    {
+      "reference": "a ä <eps> A A <eps>",
+      "hypothesis": ""
+    },
+    {
+      "reference": "(noise) a <eps> Ä A (noise)",
+      "hypothesis": ""
+    },
+    {
+      "reference": "A ä @ 好 @",
+      "hypothesis": "<eps> <eps>"
+    },
+    {
+      "reference": "好",
+      "hypothesis": "b"
+    },
+    {
+      "reference": "你",
+      "hypothesis": "Ä 你 b 你 <eps> b"
+    },
+    {
+      "reference": "Ä <eps>",
+      "hypothesis": "<eps>"
+    },
+    {
+      "reference": "b A 42 a @",
+      "hypothesis": "好 ä A 好 好 42 A 42 A"
+    },
+    {
+      "reference": "你 好 @ A A (noise) a @ A",
+      "hypothesis": "a Ä (noise) @ <eps> Ä 你"
+    },
+    {
+      "reference": "a a A 42 @ ä 42 b",
+      "hypothesis": "@ b"
+    },
+    {
+      "reference": "你 ä @ 42 ä",
+      "hypothesis": "好 <eps> Ä (noise) @"
+    },
+    {
+      "reference": "a ä A A (noise) Ä",
+      "hypothesis": "ä 好 ä (noise) b A"
+    },
+    {
+      "reference": "你 <eps> 你 (noise)",
+      "hypothesis": "你"
+    },
+    {
+      "reference": "Ä ä <eps> Ä (noise) A a",
+      "hypothesis": "你 A ä b (noise) A @ ä 好"
+    },
+    {
+      "reference": "A Ä b A @ @",
+      "hypothesis": "好 <eps> 你"
+    },
+    {
+      "reference": "ä Ä (noise) b 你 好",
+      "hypothesis": "Ä <eps> 42 好 Ä 你 @ ä"
+    },
+    {
+      "reference": "@ ä Ä @ @ 你 A 你 @",
+      "hypothesis": "a 42 b 42 <eps>"
+    },
+    {
+      "reference": "a (noise) 好 你 (noise) Ä 好",
+      "hypothesis": "@ 42 @ @ <eps> 好 <eps> (noise)"
+    },
+    {
+      "reference": "<eps> (noise) (noise) A (noise) a",
+      "hypothesis": "42 A 你 好 @ @ a"
+    },
+    {
+      "reference": "A @",
+      "hypothesis": ""
+    },
+    {
+      "reference": "你 A b b (noise) (noise) b 42",
+      "hypothesis": "a @"
+    },
+    {
+      "reference": "A ä a A <eps> b @ <eps>",
+      "hypothesis": "Ä (noise) 你 @ b <eps>"
+    },
+    {
+      "reference": "你 Ä 你 42 你 @ a",
+      "hypothesis": "好 A 你 42"
+    },
+    {
+      "reference": "@ A b b (noise) <eps> (noise) Ä",
+      "hypothesis": "(noise) b A (noise) @ Ä"
+    },
+    {
+      "reference": "<eps> ä A",
+      "hypothesis": "42 Ä <eps> ä (noise) 42"
+    },
+    {
+      "reference": "好 你 b 42 b A",
+      "hypothesis": "a ä a 好 你 ä Ä"
+    },
+    {
+      "reference": "a a ä",
+      "hypothesis": "@ @ b 42"
+    },
+    {
+      "reference": "Ä 42 你 b ä 42 <eps> 好 42",
+      "hypothesis": "b"
+    },
+    {
+      "reference": "42 42 (noise) (noise)",
+      "hypothesis": "A A a @ 好 ä <eps>"
+    },
+    {
+      "reference": "好 Ä 好 A ä 42 A 好 你",
+      "hypothesis": "b 42 a a a 你 A 42"
+    },
+    {
+      "reference": "@ @ <eps> 你 <eps> ä 你",
+      "hypothesis": ""
+    },
+    {
+      "reference": "A 你 <eps> Ä",
+      "hypothesis": "A"
+    },
+    {
+      "reference": "b <eps> @ 你 42 42 b (noise)",
+      "hypothesis": "A b @ b 42 42"
+    },
+    {
+      "reference": "<eps> b 42",
+      "hypothesis": "ä 42"
+    },
+    {
+      "reference": "a",
+      "hypothesis": "42 @ Ä (noise) Ä a 你 (noise) 42"
+    },
+    {
+      "reference": "42 b ä a",
+      "hypothesis": "A b 好 42 a (noise) 42"
+    },
+    {
+      "reference": "Ä (noise) 你",
+      "hypothesis": "@"
+    },
+    {
+      "reference": "42 A 你 ä <eps> Ä 你 你 Ä",
+      "hypothesis": "A a 你"
+    },
+    {
+      "reference": "ä 你 a 42 a 你",
+      "hypothesis": "@ Ä 你 42"
+    },
+    {
+      "reference": "ä A a 42 <eps>",
+      "hypothesis": "@ 你"
+    },
+    {
+      "reference": "<eps>",
+      "hypothesis": "ä 你 Ä <eps>"
+    },
+    {
+      "reference": "(noise) (noise) 你",
+      "hypothesis": "(noise) <eps> 好 A 42 A"
+    },
+    {
+      "reference": "ä A 你 a <eps> (noise) @",
+      "hypothesis": ""
+    },
+    {
+      "reference": "Ä <eps> Ä b 你",
+      "hypothesis": "@ b"
+    },
+    {
+      "reference": "b a Ä @ @",
+      "hypothesis": "<eps> <eps> Ä (noise) A b"
+    },
+    {
+      "reference": "<eps> 42 <eps> A 42 好",
+      "hypothesis": "你 42 b Ä ä Ä 42 @"
+    },
+    {
+      "reference": "ä 好 <eps>",
+      "hypothesis": "好"
+    },
+    {
+      "reference": "A <eps> 你 <eps> ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "<eps> 42 b",
+      "hypothesis": "a 好 Ä 好 (noise) 42 <eps>"
+    },
+    {
+      "reference": "A @ (noise) 42 a 42 42 42 b",
+      "hypothesis": "你 Ä"
+    },
+    {
+      "reference": "A 好",
+      "hypothesis": "A"
+    },
+    {
+      "reference": "你 ä",
+      "hypothesis": "A 你 a 42 <eps> @"
+    },
+    {
+      "reference": "(noise) 42 你 你 Ä",
+      "hypothesis": "A <eps> A A A"
+    },
+    {
+      "reference": "Ä",
+      "hypothesis": "b a ä (noise) 你 a Ä"
+    },
+    {
+      "reference": "@ a 42 <eps> b ä",
+      "hypothesis": "b 你"
+    },
+    {
+      "reference": "42 Ä Ä (noise) b 42 A",
+      "hypothesis": "(noise) 你 ä"
+    },
+    {
+      "reference": "ä (noise) 42 b",
+      "hypothesis": "a 好 A ä"
+    },
+    {
+      "reference": "@",
+      "hypothesis": "<eps> Ä a"
+    },
+    {
+      "reference": "b <eps> 好 b A a ä a <eps>",
+      "hypothesis": "A a"
+    },
+    {
+      "reference": "A (noise) <eps> 你 好 你 <eps> A ä",
+      "hypothesis": "@ Ä"
+    },
+    {
+      "reference": "你 <eps>",
+      "hypothesis": ""
+    },
+    {
+      "reference": "好 好 a (noise) <eps> 42 你",
+      "hypothesis": "A b 你"
+    },
+    {
+      "reference": "(noise) A 你 ä Ä",
+      "hypothesis": "你 b b"
+    },
+    {
+      "reference": "@",
+      "hypothesis": ""
+    },
+    {
+      "reference": "Ä 42 Ä A a 你 <eps> 42 42",
+      "hypothesis": "你 Ä b A A Ä Ä ä"
+    },
+    {
+      "reference": "b 你 b b @ ä 42 (noise) @",
+      "hypothesis": "@ 42 Ä b <eps>"
+    },
+    {
+      "reference": "42 b (noise) 42 42 @ 好 你",
+      "hypothesis": "ä"
+    },
+    {
+      "reference": "@ b b",
+      "hypothesis": "(noise) 好 好 (noise) A A (noise) A"
+    },
+    {
+      "reference": "好 <eps> @ 好",
+      "hypothesis": "(noise) (noise) b @ (noise) ä A 42"
+    },
+    {
+      "reference": "ä Ä b <eps>",
+      "hypothesis": "Ä @ ä @ 好 @ b"
+    },
+    {
+      "reference": "ä a b <eps> @ b 你 你",
+      "hypothesis": "<eps>"
+    },
+    {
+      "reference": "ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "好 ä A A ä",
+      "hypothesis": "42 <eps> <eps> Ä 好 A"
+    },
+    {
+      "reference": "b 好 42 @",
+      "hypothesis": "(noise) <eps>"
+    },
+    {
+      "reference": "你 @ a b 42 42",
+      "hypothesis": "@ 你 @ A Ä 42 你 (noise) <eps>"
+    },
+    {
+      "reference": "@",
+      "hypothesis": "(noise) 42 ä 你 42 42"
+    },
+    {
+      "reference": "b A a @ @ 你 ä",
+      "hypothesis": "Ä 你 ä"
+    },
+    {
+      "reference": "b 42 42 42 a ä @ 42 Ä",
+      "hypothesis": "a"
+    },
+    {
+      "reference": "你 a",
+      "hypothesis": "A 42 b Ä a b"
+    },
+    {
+      "reference": "42 好 <eps> b (noise)",
+      "hypothesis": "a a (noise) A"
+    },
+    {
+      "reference": "@ Ä A <eps> Ä @ Ä 你",
+      "hypothesis": "你 42 好 <eps> @ <eps> Ä Ä"
+    },
+    {
+      "reference": "(noise) b b 好 a a",
+      "hypothesis": "Ä 好"
+    },
+    {
+      "reference": "a <eps> A 42 A 你 @ ä",
+      "hypothesis": "你 b A A @ A b ä 你"
+    },
+    {
+      "reference": "你 好 a (noise) ä b 好 42",
+      "hypothesis": "好 (noise) @ (noise) ä ä <eps>"
+    },
+    {
+      "reference": "a ä (noise) Ä a 你 Ä Ä 42",
+      "hypothesis": "<eps> (noise) Ä"
+    },
+    {
+      "reference": "ä A a @",
+      "hypothesis": "<eps> (noise) Ä @ 你 你"
+    },
+    {
+      "reference": "你",
+      "hypothesis": "你 Ä A b 好 42 好"
+    },
+    {
+      "reference": "@ ä <eps> a 42 a @ Ä",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "(noise) @ 42 <eps> b b @ Ä 42",
+      "hypothesis": "b @ (noise) <eps> A 你 b A"
+    },
+    {
+      "reference": "ä A @ a A (noise) 你 ä ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "@ (noise)",
+      "hypothesis": ""
+    },
+    {
+      "reference": "<eps> 你 (noise) 好 好 好 (noise) 好",
+      "hypothesis": "你"
+    },
+    {
+      "reference": "Ä ä ä b ä a",
+      "hypothesis": "好 @ b a A"
+    },
+    {
+      "reference": "ä (noise) ä @ a (noise) a a 42",
+      "hypothesis": "42 ä a 42 <eps> 你"
+    },
+    {
+      "reference": "你 ä 42 42 好 好 <eps> 42",
+      "hypothesis": "(noise) @ Ä b 好 ä ä Ä 你"
+    },
+    {
+      "reference": "<eps> ä (noise) 好 42 你",
+      "hypothesis": "ä @"
+    },
+    {
+      "reference": "b (noise)",
+      "hypothesis": "<eps> <eps> (noise) (noise)"
+    },
+    {
+      "reference": "@ Ä Ä (noise) Ä a",
+      "hypothesis": "<eps> A @ A <eps>"
+    },
+    {
+      "reference": "A",
+      "hypothesis": "@ b 你"
+    },
+    {
+      "reference": "(noise) 你 Ä Ä Ä A",
+      "hypothesis": "a"
+    },
+    {
+      "reference": "A 你 @ ä",
+      "hypothesis": "42 你"
+    },
+    {
+      "reference": "b 你 42 A 好",
+      "hypothesis": "a ä A ä"
+    },
+    {
+      "reference": "你 <eps> @ A 你 你",
+      "hypothesis": "好 @"
+    },
+    {
+      "reference": "42 a <eps> a 你",
+      "hypothesis": ""
+    },
+    {
+      "reference": "<eps>",
+      "hypothesis": "A 好 (noise) 好 ä 好 A 好"
+    },
+    {
+      "reference": "<eps> b <eps> <eps> Ä 42 <eps>",
+      "hypothesis": "(noise) <eps> (noise) (noise)"
+    },
+    {
+      "reference": "a 好",
+      "hypothesis": "42 b"
+    },
+    {
+      "reference": "Ä ä 42",
+      "hypothesis": "Ä"
+    },
+    {
+      "reference": "<eps> 42",
+      "hypothesis": "a a A ä <eps> <eps> (noise)"
+    },
+    {
+      "reference": "b 你 42",
+      "hypothesis": "42 @ A"
+    },
+    {
+      "reference": "ä 42 <eps> 你 42 好 Ä Ä (noise)",
+      "hypothesis": ""
+    },
+    {
+      "reference": "A A a a b",
+      "hypothesis": ""
+    },
+    {
+      "reference": "b (noise)",
+      "hypothesis": "@ a b a 好 A <eps> @ @"
+    },
+    {
+      "reference": "a Ä Ä @ @",
+      "hypothesis": "Ä b (noise) 好 ä Ä b A"
+    },
+    {
+      "reference": "<eps> ä a Ä <eps> 好 @",
+      "hypothesis": "<eps> a @ A 42 a a a"
+    },
+    {
+      "reference": "A 42",
+      "hypothesis": "好 (noise) 好"
+    },
+    {
+      "reference": "a ä b 好 <eps> (noise) A Ä",
+      "hypothesis": "Ä 你 你"
+    },
+    {
+      "reference": "a ä 42 a 好",
+      "hypothesis": "b Ä b <eps> @ A @ 你"
+    },
+    {
+      "reference": "b 好 @ 42 ä Ä 你 <eps> A",
+      "hypothesis": "Ä A (noise) <eps> (noise) @ 你"
+    },
+    {
+      "reference": "A a ä <eps> b",
+      "hypothesis": "(noise) a"
+    },
+    {
+      "reference": "你 42 a a ä b b <eps>",
+      "hypothesis": "ä ä Ä ä Ä 42 A 你"
+    },
+    {
+      "reference": "ä A @ Ä b @ 你 ä 42",
+      "hypothesis": "Ä"
+    },
+    {
+      "reference": "你 好 42",
+      "hypothesis": "Ä a"
+    },
+    {
+      "reference": "你",
+      "hypothesis": "A 好 @ 好 (noise) b"
+    },
+    {
+      "reference": "(noise) 你",
+      "hypothesis": "ä b A"
+    },
+    {
+      "reference": "A A 42 42 Ä 好 a A A",
+      "hypothesis": "42 42 42 @ (noise) Ä @ a b"
+    },
+    {
+      "reference": "<eps> @ Ä a @",
+      "hypothesis": "42 好 b A b"
+    },
+    {
+      "reference": "Ä <eps> 好",
+      "hypothesis": "b"
+    },
+    {
+      "reference": "Ä <eps>",
+      "hypothesis": "(noise) (noise) 你 Ä a @ (noise) <eps> <eps>"
+    },
+    {
+      "reference": "好",
+      "hypothesis": "a ä 42 @"
+    },
+    {
+      "reference": "@ ä b b <eps> <eps> A",
+      "hypothesis": "<eps> Ä (noise) 42"
+    },
+    {
+      "reference": "ä ä b A 42",
+      "hypothesis": "(noise) <eps> a b Ä (noise) A"
+    },
+    {
+      "reference": "b 你 a a A",
+      "hypothesis": "(noise) (noise) 你 <eps> 好"
+    },
+    {
+      "reference": "<eps> A (noise) @ 42 Ä a",
+      "hypothesis": "Ä ä 好 (noise) 好 你 @ @"
+    },
+    {
+      "reference": "@ A A <eps>",
+      "hypothesis": "你 b a 好 A a a"
+    },
+    {
+      "reference": "(noise) A",
+      "hypothesis": "@ 42 (noise)"
+    },
+    {
+      "reference": "b 好",
+      "hypothesis": "(noise) (noise) 你 b (noise) 42 Ä"
+    },
+    {
+      "reference": "@ b 好 Ä @ 你 (noise) 42 (noise)",
+      "hypothesis": "你 <eps>"
+    },
+    {
+      "reference": "你 A a ä 好 (noise) 你",
+      "hypothesis": "Ä b b A 好 (noise)"
+    },
+    {
+      "reference": "好 b (noise) (noise) A 好 b 好",
+      "hypothesis": "ä Ä @ <eps>"
+    },
+    {
+      "reference": "(noise) a 好 b",
+      "hypothesis": "42 a"
+    },
+    {
+      "reference": "42 ä",
+      "hypothesis": "ä 你 <eps> ä Ä (noise)"
+    },
+    {
+      "reference": "Ä <eps> b ä",
+      "hypothesis": "你 ä a a a Ä 好 ä"
+    },
+    {
+      "reference": "<eps> ä Ä b 你 Ä ä 42",
+      "hypothesis": "<eps> Ä Ä (noise) <eps> Ä a"
+    },
+    {
+      "reference": "b b 42 (noise) 42 <eps> a Ä 你",
+      "hypothesis": "(noise) 好 ä 好 42 你 (noise) 42"
+    },
+    {
+      "reference": "<eps> a <eps> 42 你 a A 好 42",
+      "hypothesis": "42 好 ä (noise)"
+    },
+    {
+      "reference": "(noise) 你 Ä @ Ä 好",
+      "hypothesis": "(noise) <eps> Ä 42 ä 你 你 b"
+    },
+    {
+      "reference": "@",
+      "hypothesis": "<eps> 42 ä A"
+    },
+    {
+      "reference": "@ Ä 42 @ a a b 你 a",
+      "hypothesis": "ä 42"
+    },
+    {
+      "reference": "b ä (noise) 好 好 Ä",
+      "hypothesis": "A ä a Ä a A b @"
+    },
+    {
+      "reference": "@ <eps> <eps> 42 42 你 (noise) b <eps>",
+      "hypothesis": "A a 42 a 42 b A A"
+    },
+    {
+      "reference": "A 你 你 b (noise) a @ A",
+      "hypothesis": "a"
+    },
+    {
+      "reference": "好 Ä 好",
+      "hypothesis": ""
+    },
+    {
+      "reference": "a @ a",
+      "hypothesis": "a (noise) 42 b <eps> Ä"
+    },
+    {
+      "reference": "你 b",
+      "hypothesis": "A 42 Ä b a Ä @ <eps>"
+    },
+    {
+      "reference": "42 42 A <eps> <eps> ä @ Ä",
+      "hypothesis": "@ Ä"
+    },
+    {
+      "reference": "<eps> A 好",
+      "hypothesis": "42"
+    },
+    {
+      "reference": "<eps> (noise) 你 A @ A",
+      "hypothesis": "Ä Ä"
+    },
+    {
+      "reference": "好 你 A @ a A",
+      "hypothesis": "ä"
+    },
+    {
+      "reference": "ä @ @ <eps> Ä",
+      "hypothesis": "@"
+    },
+    {
+      "reference": "好 ä",
+      "hypothesis": "42 (noise) <eps> A 你"
+    },
+    {
+      "reference": "你",
+      "hypothesis": "Ä 你"
+    },
+    {
+      "reference": "A a 42",
+      "hypothesis": "ä <eps> a 42 b Ä 好 你 <eps>"
+    },
+    {
+      "reference": "Ä b",
+      "hypothesis": "@ a ä 42 42 (noise) 42 @ ä"
+    },
+    {
+      "reference": "@ 你 42 b A <eps> 42",
+      "hypothesis": "a a Ä A a a Ä a Ä"
+    },
+    {
+      "reference": "ä A 42",
+      "hypothesis": "Ä <eps> 好 (noise)"
+    },
+    {
+      "reference": "@ ä 42 @ 你 42 @ 你",
+      "hypothesis": "a b"
+    },
+    {
+      "reference": "42 a 42 42",
+      "hypothesis": "a"
+    },
+    {
+      "reference": "A",
+      "hypothesis": "<eps> ä Ä <eps> b a"
+    },
+    {
+      "reference": "@ (noise) (noise) Ä 好 @ 你",
+      "hypothesis": "A 好 A Ä (noise) @"
+    },
+    {
+      "reference": "@ A 你 好 你",
+      "hypothesis": "@ b b (noise) 42 a"
+    },
+    {
+      "reference": "42 b (noise) a",
+      "hypothesis": "ä"
+    },
+    {
+      "reference": "42 <eps>",
+      "hypothesis": "A"
+    },
+    {
+      "reference": "<eps> A",
+      "hypothesis": "(noise) a"
+    },
+    {
+      "reference": "42",
+      "hypothesis": "@ 42 a Ä a"
+    },
+    {
+      "reference": "a A ä",
+      "hypothesis": "42 (noise) Ä a <eps> 42 a A"
+    },
+    {
+      "reference": "好 你 <eps> <eps> @",
+      "hypothesis": "ä 你 @ b a a"
+    },
+    {
+      "reference": "A (noise) Ä 你 (noise) b 你 好",
+      "hypothesis": "b ä (noise)"
+    },
+    {
+      "reference": "(noise) 42 (noise) (noise) 你",
+      "hypothesis": "a Ä 你"
+    },
+    {
+      "reference": "A 你 b 你 好",
+      "hypothesis": "好 a b 你 (noise)"
+    },
+    {
+      "reference": "42 a 42 Ä",
+      "hypothesis": "@ a 42 (noise)"
+    },
+    {
+      "reference": "你 b b 42 @ a A",
+      "hypothesis": "Ä"
+    },
+    {
+      "reference": "A 好 ä <eps> (noise) Ä",
+      "hypothesis": "Ä 42 (noise) ä"
+    },
+    {
+      "reference": "你 <eps> a A",
+      "hypothesis": "(noise) <eps> 你 A Ä A 好 <eps>"
+    },
+    {
+      "reference": "@",
+      "hypothesis": "你 ä Ä b 你"
+    },
+    {
+      "reference": "A ä 42 42",
+      "hypothesis": ""
+    },
+    {
+      "reference": "a",
+      "hypothesis": "a 你 你 ä"
+    },
+    {
+      "reference": "ä 42 (noise) <eps>",
+      "hypothesis": "ä 好 好 A (noise) ä 好 a"
+    },
+    {
+      "reference": "好 Ä",
+      "hypothesis": "Ä a 42 @ 42"
+    },
+    {
+      "reference": "A 你 ä a 你",
+      "hypothesis": "ä 你 a (noise) 好 <eps> (noise)"
+    },
+    {
+      "reference": "Ä ä <eps> (noise) b 好",
+      "hypothesis": "(noise) a <eps> <eps> a"
+    },
+    {
+      "reference": "A 42",
+      "hypothesis": "Ä a @ @ (noise) a <eps> @"
+    },
+    {
+      "reference": "a 好",
+      "hypothesis": "<eps> 你 42 a Ä <eps> A 好"
+    },
+    {
+      "reference": "你 42 你 b 你 @ (noise) <eps> 42",
+      "hypothesis": "b a a a 好 a 你"
+    },
+    {
+      "reference": "好 Ä ä a (noise) ä A",
+      "hypothesis": "你"
+    },
+    {
+      "reference": "好 a @ Ä ä <eps> Ä (noise)",
+      "hypothesis": "ä Ä b"
+    },
+    {
+      "reference": "A",
+      "hypothesis": "ä ä @ 你 你 A 42"
+    },
+    {
+      "reference": "好 好",
+      "hypothesis": "b 好 (noise) 42 好"
+    },
+    {
+      "reference": "A 你 你 你 (noise) Ä 42 a",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "@ ä b ä",
+      "hypothesis": "42 Ä"
+    },
+    {
+      "reference": "<eps> <eps> 42 a <eps> 你 <eps> <eps> (noise)",
+      "hypothesis": ""
+    },
+    {
+      "reference": "b 42 a ä ä a a",
+      "hypothesis": "A (noise) A 你 <eps> Ä 好 (noise) A"
+    },
+    {
+      "reference": "好 你 @ a a",
+      "hypothesis": "a 42 好 42"
+    },
+    {
+      "reference": "<eps> @ a b 42",
+      "hypothesis": "好 你 Ä ä Ä"
+    },
+    {
+      "reference": "(noise) 42 好 @ Ä @",
+      "hypothesis": "A b a Ä ä (noise) Ä 好 A"
+    },
+    {
+      "reference": "Ä ä (noise) A 好 好 @ (noise) ä",
+      "hypothesis": "A"
+    },
+    {
+      "reference": "(noise) b 好",
+      "hypothesis": "你 (noise)"
+    },
+    {
+      "reference": "ä 你 42",
+      "hypothesis": "好 <eps> <eps> Ä ä"
+    },
+    {
+      "reference": "Ä b Ä 42",
+      "hypothesis": "42 <eps>"
+    },
+    {
+      "reference": "42 Ä a",
+      "hypothesis": ""
+    },
+    {
+      "reference": "Ä 好 ä a",
+      "hypothesis": "a 好 Ä Ä"
+    },
+    {
+      "reference": "b",
+      "hypothesis": ""
+    },
+    {
+      "reference": "42 好 b ä 42",
+      "hypothesis": "A 好 b (noise) 好 A 42"
+    },
+    {
+      "reference": "ä",
+      "hypothesis": "A Ä 你"
+    },
+    {
+      "reference": "你 A @ Ä 你 好 (noise)",
+      "hypothesis": "A @ @ (noise)"
+    },
+    {
+      "reference": "A @ 42 好 b Ä <eps> 好 你",
+      "hypothesis": "(noise) <eps> (noise) (noise) <eps> Ä"
+    },
+    {
+      "reference": "A",
+      "hypothesis": "@ 你"
+    },
+    {
+      "reference": "@ (noise) a (noise) <eps> Ä",
+      "hypothesis": "<eps> <eps> 你 (noise) (noise) Ä Ä 好"
+    },
+    {
+      "reference": "a 好 ä Ä (noise) 好 @ a 好",
+      "hypothesis": "A a"
+    },
+    {
+      "reference": "@ ä b <eps> 你 b 好",
+      "hypothesis": "@ b <eps> 你 你 A (noise)"
+    },
+    {
+      "reference": "a <eps> Ä 42 好 a <eps> b",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "A",
+      "hypothesis": "42 好 ä b 42 @ 你 (noise) ä"
+    },
+    {
+      "reference": "b (noise) <eps> a",
+      "hypothesis": "a"
+    },
+    {
+      "reference": "<eps>",
+      "hypothesis": "A 42 Ä Ä Ä 42"
+    },
+    {
+      "reference": "Ä 你 @ <eps> a",
+      "hypothesis": "ä 你 你"
+    },
+    {
+      "reference": "@ ä",
+      "hypothesis": "好 (noise)"
+    },
+    {
+      "reference": "Ä b 好",
+      "hypothesis": "b (noise) a Ä 你 Ä Ä"
+    },
+    {
+      "reference": "A a Ä 好 a @ A ä b",
+      "hypothesis": "好 (noise) 你 好 a A 好"
+    },
+    {
+      "reference": "你 好",
+      "hypothesis": "a 42 42"
+    },
+    {
+      "reference": "42 b",
+      "hypothesis": "A 好 42 b 42 b"
+    },
+    {
+      "reference": "ä @ (noise) Ä @",
+      "hypothesis": "你 ä b 你 (noise) 你"
+    },
+    {
+      "reference": "ä (noise) 你 <eps> Ä A 好 A",
+      "hypothesis": "a (noise) @ 42 <eps>"
+    },
+    {
+      "reference": "42 ä",
+      "hypothesis": "A 你 b @"
+    },
+    {
+      "reference": "a 好 (noise) b 好 42 b",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "b 你 A <eps> 42",
+      "hypothesis": "Ä <eps> 42 <eps> 42 A 42 A"
+    },
+    {
+      "reference": "b @ 好",
+      "hypothesis": "好 <eps> ä b (noise) 你"
+    },
+    {
+      "reference": "Ä",
+      "hypothesis": "Ä"
+    },
+    {
+      "reference": "你 <eps> <eps> A",
+      "hypothesis": "(noise) 你 42"
+    },
+    {
+      "reference": "42",
+      "hypothesis": "Ä b 好 好 <eps> ä b"
+    },
+    {
+      "reference": "A b 你 a",
+      "hypothesis": "Ä (noise) b a ä 你 b ä"
+    },
+    {
+      "reference": "<eps> 好 A 好",
+      "hypothesis": "ä 你 b 42 好 a 好 b b"
+    },
+    {
+      "reference": "a 你 ä ä b Ä 42",
+      "hypothesis": "你 a A b a (noise) b (noise)"
+    },
+    {
+      "reference": "好 a b A 你 Ä",
+      "hypothesis": "a (noise) a"
+    },
+    {
+      "reference": "@ 好 <eps> b 你 b 你 你 42",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "@ 好 @ a 好",
+      "hypothesis": "b ä (noise) 42 b"
+    },
+    {
+      "reference": "ä <eps> 好 你 42",
+      "hypothesis": "@"
+    },
+    {
+      "reference": "(noise) a a Ä",
+      "hypothesis": "@ A @ 你 @ @ A 你"
+    },
+    {
+      "reference": "<eps> ä Ä <eps>",
+      "hypothesis": "你 你 好 A b 你"
+    },
+    {
+      "reference": "@",
+      "hypothesis": "好"
+    },
+    {
+      "reference": "a 42 (noise) <eps> 42 <eps> ä a (noise)",
+      "hypothesis": "ä <eps>"
+    },
+    {
+      "reference": "42 a (noise) A 你 Ä",
+      "hypothesis": "a @ ä (noise) ä 42 (noise) @ a"
+    },
+    {
+      "reference": "<eps> (noise) Ä 你 A",
+      "hypothesis": "@ a"
+    },
+    {
+      "reference": "a 42 <eps> @ b @ @ 你",
+      "hypothesis": "42 (noise)"
+    },
+    {
+      "reference": "Ä 你 <eps> a b",
+      "hypothesis": "Ä @ 好 @ 好 好 Ä @"
+    },
+    {
+      "reference": "<eps> (noise) 好",
+      "hypothesis": "A 好 好 A b ä ä"
+    },
+    {
+      "reference": "b 好 a (noise)",
+      "hypothesis": "42 a"
+    },
+    {
+      "reference": "42 42 你 ä 42 (noise) @",
+      "hypothesis": "<eps> A (noise) 42 42 Ä b"
+    },
+    {
+      "reference": "a ä @ a 你 ä b (noise) 好",
+      "hypothesis": "<eps> 好 (noise) 你 好"
+    },
+    {
+      "reference": "@ (noise) Ä 42 b",
+      "hypothesis": "42 (noise) (noise) A 好 (noise) Ä Ä 42"
+    },
+    {
+      "reference": "a (noise) (noise) b 42 b",
+      "hypothesis": "<eps> 你 A @"
+    },
+    {
+      "reference": "(noise)",
+      "hypothesis": "<eps> (noise) b b"
+    },
+    {
+      "reference": "A (noise) A <eps> ä A",
+      "hypothesis": "42 ä a"
+    },
+    {
+      "reference": "好 A <eps> 好 (noise) (noise) @ Ä",
+      "hypothesis": "你 你 <eps> 你 <eps> Ä 你"
+    },
+    {
+      "reference": "a ä A 好 ä (noise) ä (noise) 你",
+      "hypothesis": "<eps> (noise) 好 好 42 42 @ <eps> 好"
+    },
+    {
+      "reference": "你 a b ä 42 你 @ 你 A",
+      "hypothesis": "好 a 42 <eps> <eps> a b"
+    },
+    {
+      "reference": "ä 好 <eps> A",
+      "hypothesis": "@ 你 A A a <eps> 你 42"
+    },
+    {
+      "reference": "A a",
+      "hypothesis": "@ b <eps> <eps> 你 a ä a"
+    },
+    {
+      "reference": "b 好 @ Ä",
+      "hypothesis": "b <eps> Ä @ <eps> b 你 ä 42"
+    },
+    {
+      "reference": "b A <eps> 你",
+      "hypothesis": "b ä (noise) A <eps>"
+    },
+    {
+      "reference": "(noise) Ä b <eps> a 好 好 @ (noise)",
+      "hypothesis": "@ Ä 好 @"
+    },
+    {
+      "reference": "Ä 42 b <eps> b <eps> (noise)",
+      "hypothesis": "Ä 42"
+    },
+    {
+      "reference": "42 b b 42 (noise) b b b",
+      "hypothesis": "@ @ 好 <eps> 好 @ A"
+    },
+    {
+      "reference": "<eps> 好 (noise) a b Ä <eps> 42",
+      "hypothesis": "ä 你 (noise) b A (noise) b 好 好"
+    },
+    {
+      "reference": "@ @ a 42 ä Ä 好",
+      "hypothesis": "<eps> (noise) 你 Ä"
+    },
+    {
+      "reference": "@ (noise) Ä a <eps> Ä (noise) <eps> (noise)",
+      "hypothesis": ""
+    },
+    {
+      "reference": "你 42 A",
+      "hypothesis": "(noise) 你 b @ b 你 <eps> Ä"
+    },
+    {
+      "reference": "A a",
+      "hypothesis": "A A 你 Ä Ä"
+    },
+    {
+      "reference": "<eps> Ä",
+      "hypothesis": "42 (noise) @ 好 42 42 b"
+    },
+    {
+      "reference": "@ Ä b <eps> a <eps> Ä ä b",
+      "hypothesis": "Ä @ 你 <eps>"
+    },
+    {
+      "reference": "ä 你 A (noise) Ä (noise)",
+      "hypothesis": "好"
+    },
+    {
+      "reference": "@ ä 42",
+      "hypothesis": "你 a @"
+    },
+    {
+      "reference": "(noise) (noise) 你 ä",
+      "hypothesis": "a ä (noise) (noise) 42"
+    },
+    {
+      "reference": "好 ä @ 42 好 <eps> (noise)",
+      "hypothesis": "(noise) A ä 好 好 Ä b"
+    },
+    {
+      "reference": "@ 42 ä @ @ ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "b A",
+      "hypothesis": "你 Ä 42 好 42 b ä a"
+    },
+    {
+      "reference": "42 a b ä b ä Ä @ 42",
+      "hypothesis": ""
+    },
+    {
+      "reference": "Ä Ä 你 42 A <eps> 好 <eps>",
+      "hypothesis": "b ä a b 好"
+    },
+    {
+      "reference": "a (noise) Ä 好 ä <eps>",
+      "hypothesis": "(noise) 好 A @ <eps> ä ä A @"
+    },
+    {
+      "reference": "a",
+      "hypothesis": "<eps> 好 好 你 好 b 42 a (noise)"
+    },
+    {
+      "reference": "你 <eps> b",
+      "hypothesis": ""
+    },
+    {
+      "reference": "A",
+      "hypothesis": "你 好"
+    },
+    {
+      "reference": "好 42 ä",
+      "hypothesis": "<eps>"
+    },
+    {
+      "reference": "好",
+      "hypothesis": ""
+    },
+    {
+      "reference": "好 (noise) a (noise) <eps> b @ 你",
+      "hypothesis": "42"
+    },
+    {
+      "reference": "@ Ä",
+      "hypothesis": "@ a 好 @ 42 好"
+    },
+    {
+      "reference": "好 <eps> 42 a a b",
+      "hypothesis": "42 你 <eps> @ A A (noise)"
+    },
+    {
+      "reference": "A b (noise) Ä 你",
+      "hypothesis": "好 <eps>"
+    },
+    {
+      "reference": "(noise) 42 (noise) a (noise)",
+      "hypothesis": "好 b Ä A A @ <eps>"
+    },
+    {
+      "reference": "a @ (noise) 好 <eps> A 42",
+      "hypothesis": "<eps> A Ä ä"
+    },
+    {
+      "reference": "@",
+      "hypothesis": "a"
+    },
+    {
+      "reference": "@ b 好 (noise) @ 你",
+      "hypothesis": "(noise) b a (noise)"
+    },
+    {
+      "reference": "(noise) 42 好 <eps> a A ä 42",
+      "hypothesis": "<eps> a 你 Ä"
+    },
+    {
+      "reference": "Ä (noise) b Ä a 你 ä 好",
+      "hypothesis": "(noise) <eps> <eps> 好 <eps> b 好"
+    },
+    {
+      "reference": "ä (noise) (noise)",
+      "hypothesis": "(noise) A A"
+    },
+    {
+      "reference": "@ 42 (noise) 你 42",
+      "hypothesis": "你 A (noise) @ @ (noise) @"
+    },
+    {
+      "reference": "a b 42 Ä",
+      "hypothesis": "(noise) 好 @ (noise) (noise) A (noise) A"
+    },
+    {
+      "reference": "Ä 好 ä 好 42 (noise) 42 你",
+      "hypothesis": "42 你 a <eps> Ä @ a 你 好"
+    },
+    {
+      "reference": "42 42 你 <eps>",
+      "hypothesis": "好 a"
+    },
+    {
+      "reference": "ä <eps> Ä 42 @ (noise) Ä",
+      "hypothesis": "a"
+    },
+    {
+      "reference": "Ä 你",
+      "hypothesis": "@ 42 b <eps> b 好 42"
+    },
+    {
+      "reference": "@ ä Ä <eps> <eps> ä 好 Ä",
+      "hypothesis": "b Ä ä ä 你 Ä a"
+    },
+    {
+      "reference": "@ @ @ 42 A",
+      "hypothesis": "ä Ä a ä"
+    },
+    {
+      "reference": "b b (noise)",
+      "hypothesis": "ä <eps> ä 好 b A (noise) ä a"
+    },
+    {
+      "reference": "a <eps>",
+      "hypothesis": "A"
+    },
+    {
+      "reference": "42 a b 好 Ä b",
+      "hypothesis": "b @ ä 好 42 你 Ä"
+    },
+    {
+      "reference": "A Ä @ 42 你 b 42 <eps> @",
+      "hypothesis": ""
+    },
+    {
+      "reference": "@ 你 b a",
+      "hypothesis": "A"
+    },
+    {
+      "reference": "你 b 你 b",
+      "hypothesis": "你 42 A 你"
+    },
+    {
+      "reference": "<eps> (noise) <eps> <eps>",
+      "hypothesis": "好 Ä b ä @ b a ä"
+    },
+    {
+      "reference": "好 @ ä Ä",
+      "hypothesis": "你 ä a <eps> 你"
+    },
+    {
+      "reference": "Ä <eps> (noise)",
+      "hypothesis": "@ <eps> Ä 你 b"
+    },
+    {
+      "reference": "A 你 a A 42 <eps>",
+      "hypothesis": "Ä 你 42 好 a @ 你 ä (noise)"
+    },
+    {
+      "reference": "好 Ä b A @ ä 好",
+      "hypothesis": "Ä ä <eps>"
+    },
+    {
+      "reference": "<eps> A 42 b a A",
+      "hypothesis": "(noise) A b 42 你 <eps>"
+    },
+    {
+      "reference": "42",
+      "hypothesis": "好"
+    },
+    {
+      "reference": "<eps> @ a Ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "Ä",
+      "hypothesis": "42 a A @ b @ b <eps>"
+    },
+    {
+      "reference": "你 a b Ä",
+      "hypothesis": "<eps> A a 42 b a"
+    },
+    {
+      "reference": "Ä Ä 好 A <eps>",
+      "hypothesis": "@ ä 好 b (noise) a Ä 42"
+    },
+    {
+      "reference": "b",
+      "hypothesis": "好 b 好 42 好 b @"
+    },
+    {
+      "reference": "<eps> A b 42 b A <eps>",
+      "hypothesis": "<eps> (noise) 你 @ 好 42"
+    },
+    {
+      "reference": "@ A 42 b (noise) 你",
+      "hypothesis": "a (noise) ä b a a @"
+    },
+    {
+      "reference": "A b A a 好",
+      "hypothesis": "@ (noise)"
+    },
+    {
+      "reference": "ä 你 A A a",
+      "hypothesis": "@ <eps> A 你 a @ <eps> <eps> 你"
+    },
+    {
+      "reference": "你 A <eps> Ä <eps> 好 b Ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "Ä a <eps>",
+      "hypothesis": "b b ä @ <eps> (noise) 你"
+    },
+    {
+      "reference": "42 ä <eps> A (noise) ä ä a b",
+      "hypothesis": ""
+    },
+    {
+      "reference": "好 <eps> 42",
+      "hypothesis": "@ 42 a 你 ä"
+    },
+    {
+      "reference": "A 你 b @ (noise) 42",
+      "hypothesis": "b 42 (noise) 好 42"
+    },
+    {
+      "reference": "@ ä (noise) 好",
+      "hypothesis": "(noise) <eps> a"
+    },
+    {
+      "reference": "你",
+      "hypothesis": ""
+    },
+    {
+      "reference": "A",
+      "hypothesis": "ä 你 你 @ a <eps>"
+    },
+    {
+      "reference": "ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "<eps> @ 好 b Ä",
+      "hypothesis": "A ä"
+    },
+    {
+      "reference": "ä 你 好 Ä A",
+      "hypothesis": "好 (noise) 42 <eps> (noise)"
+    },
+    {
+      "reference": "(noise) 你 你 (noise) Ä a a",
+      "hypothesis": ""
+    },
+    {
+      "reference": "A (noise) <eps> 42 b A 你",
+      "hypothesis": "你 A"
+    },
+    {
+      "reference": "(noise) 你",
+      "hypothesis": "(noise) A <eps> (noise)"
+    },
+    {
+      "reference": "你 @ a",
+      "hypothesis": "你 A 好"
+    },
+    {
+      "reference": "好 <eps> @ ä <eps> 你 Ä",
+      "hypothesis": "Ä (noise) a ä A 你 Ä Ä"
+    },
+    {
+      "reference": "Ä A A A 你",
+      "hypothesis": "a a"
+    },
+    {
+      "reference": "ä b ä a A b",
+      "hypothesis": "@ A b @ <eps>"
+    },
+    {
+      "reference": "Ä Ä 好 你 <eps> (noise) 好 42",
+      "hypothesis": ""
+    },
+    {
+      "reference": "42 ä 你 <eps>",
+      "hypothesis": "你 ä <eps> A (noise) a b 你"
+    },
+    {
+      "reference": "a ä 42 a Ä 你 @ b @",
+      "hypothesis": "b Ä 好 (noise) <eps> A @ b A"
+    },
+    {
+      "reference": "你 你 好 42 A 你 (noise)",
+      "hypothesis": "Ä (noise)"
+    },
+    {
+      "reference": "好 你",
+      "hypothesis": "@ a <eps> a a a b"
+    },
+    {
+      "reference": "你 @",
+      "hypothesis": "A A ä Ä"
+    },
+    {
+      "reference": "42 (noise) 你",
+      "hypothesis": "<eps> 42 (noise) 好 @"
+    },
+    {
+      "reference": "好 A 你",
+      "hypothesis": "a a Ä @ <eps> b 42 (noise) @"
+    },
+    {
+      "reference": "好",
+      "hypothesis": "好 @ b @ (noise)"
+    },
+    {
+      "reference": "Ä 你",
+      "hypothesis": "Ä @ a 你 好 (noise)"
+    },
+    {
+      "reference": "(noise) a",
+      "hypothesis": "@ 好 @ @ @ Ä 好"
+    },
+    {
+      "reference": "Ä b ä b a <eps> <eps>",
+      "hypothesis": "Ä Ä ä"
+    },
+    {
+      "reference": "a 好 b 你 A 你 a 好",
+      "hypothesis": "@ ä (noise) <eps> (noise) <eps> b @"
+    },
+    {
+      "reference": "b a a A",
+      "hypothesis": "A 你 (noise) ä 你 a A"
+    },
+    {
+      "reference": "(noise)",
+      "hypothesis": "42 ä a 42 <eps> 你 @"
+    },
+    {
+      "reference": "b @ b Ä b Ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "(noise)",
+      "hypothesis": "你 <eps> <eps> @ b <eps>"
+    },
+    {
+      "reference": "@ 好",
+      "hypothesis": "b @ a 你"
+    },
+    {
+      "reference": "42 ä b",
+      "hypothesis": "A @ <eps> A"
+    },
+    {
+      "reference": "Ä <eps> @",
+      "hypothesis": "a 好 A"
+    },
+    {
+      "reference": "<eps> b 你 42 你 ä 42 A",
+      "hypothesis": "@ 你 <eps> 你 好 <eps> ä"
+    },
+    {
+      "reference": "a 你 A ä",
+      "hypothesis": "a (noise) (noise) ä 好"
+    },
+    {
+      "reference": "你",
+      "hypothesis": "你 你 @ (noise) Ä Ä (noise)"
+    },
+    {
+      "reference": "ä a a ä 42 42 42 (noise)",
+      "hypothesis": "你 (noise) A 你 你 a 你"
+    },
+    {
+      "reference": "42 42 A 42 好 (noise) <eps> 你 @",
+      "hypothesis": "42 ä <eps> <eps> ä A ä 42 (noise)"
+    },
+    {
+      "reference": "@ Ä",
+      "hypothesis": "Ä (noise) 好 42 <eps> 好 好 a"
+    },
+    {
+      "reference": "(noise) Ä (noise) 你 你 a",
+      "hypothesis": "(noise) 42 你 好 @ <eps> Ä 好 (noise)"
+    },
+    {
+      "reference": "42 好 42 A b ä 你",
+      "hypothesis": "你 @ 42 a b"
+    },
+    {
+      "reference": "42 (noise)",
+      "hypothesis": "@ <eps> 42 (noise) (noise) ä"
+    },
+    {
+      "reference": "a ä 42 @ b b Ä",
+      "hypothesis": "好 <eps> b 好 ä"
+    },
+    {
+      "reference": "Ä",
+      "hypothesis": "@ a (noise) <eps> b 好"
+    },
+    {
+      "reference": "<eps> ä b (noise)",
+      "hypothesis": "Ä @ Ä b 好 @ @ a"
+    },
+    {
+      "reference": "你 Ä",
+      "hypothesis": "Ä <eps>"
+    },
+    {
+      "reference": "b (noise) @ @ Ä @",
+      "hypothesis": "A 好 a"
+    },
+    {
+      "reference": "A 42 b ä",
+      "hypothesis": "A @ A 42 a"
+    },
+    {
+      "reference": "(noise) b 你 <eps> 好 @",
+      "hypothesis": "42"
+    },
+    {
+      "reference": "你 a A",
+      "hypothesis": ""
+    },
+    {
+      "reference": "A 42 好 Ä a a",
+      "hypothesis": "好 <eps> a (noise) (noise) A a A Ä"
+    },
+    {
+      "reference": "A <eps>",
+      "hypothesis": "ä 42 <eps> 42 好"
+    },
+    {
+      "reference": "好 @ <eps> a",
+      "hypothesis": "Ä ä A 好 42 ä @ ä ä"
+    },
+    {
+      "reference": "<eps> A 42 a",
+      "hypothesis": "a 你 (noise) (noise) ä ä A"
+    },
+    {
+      "reference": "A (noise) b Ä (noise) A ä a A",
+      "hypothesis": "b 好 ä ä 你"
+    },
+    {
+      "reference": "@ 42",
+      "hypothesis": "b (noise) a A 好 <eps>"
+    },
+    {
+      "reference": "你 Ä @ 你 Ä",
+      "hypothesis": "a"
+    },
+    {
+      "reference": "A 你 Ä ä",
+      "hypothesis": "你 你 @"
+    },
+    {
+      "reference": "42 你",
+      "hypothesis": "42 ä 好 <eps> b"
+    },
+    {
+      "reference": "你 Ä @",
+      "hypothesis": "42 a 42 a"
+    },
+    {
+      "reference": "你 b ä ä 好 b <eps> @ 好",
+      "hypothesis": ""
+    },
+    {
+      "reference": "A b",
+      "hypothesis": "好 <eps> A"
+    },
+    {
+      "reference": "<eps> (noise) ä 好 你 ä <eps> Ä",
+      "hypothesis": "a <eps> b a (noise)"
+    },
+    {
+      "reference": "(noise)",
+      "hypothesis": ""
+    },
+    {
+      "reference": "@ ä Ä 42 A <eps> a",
+      "hypothesis": "ä 42 (noise)"
+    },
+    {
+      "reference": "<eps> 好 A <eps> A",
+      "hypothesis": "a @"
+    },
+    {
+      "reference": "b",
+      "hypothesis": "42 42 你 a 你 b (noise)"
+    },
+    {
+      "reference": "@ b b 你 a @ 好 @",
+      "hypothesis": "Ä 你 b 42 a"
+    },
+    {
+      "reference": "b 好 ä A a Ä 你",
+      "hypothesis": "<eps> 你 @"
+    },
+    {
+      "reference": "Ä b (noise) A A Ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "42 你",
+      "hypothesis": "b b (noise)"
+    },
+    {
+      "reference": "42 ä @",
+      "hypothesis": "a ä <eps>"
+    },
+    {
+      "reference": "b Ä <eps> ä",
+      "hypothesis": "好 A 好 你"
+    },
+    {
+      "reference": "好 a 42 <eps> ä b 好 ä 你",
+      "hypothesis": "a a (noise) 好 你 @ A 好 好"
+    },
+    {
+      "reference": "@",
+      "hypothesis": ""
+    },
+    {
+      "reference": "(noise) 你 (noise) <eps> 你 你 <eps> <eps>",
+      "hypothesis": "A"
+    },
+    {
+      "reference": "@ a @ Ä A 好 b @",
+      "hypothesis": ""
+    },
+    {
+      "reference": "Ä 好 a (noise) Ä Ä A",
+      "hypothesis": "ä (noise) @"
+    },
+    {
+      "reference": "好",
+      "hypothesis": "Ä 好 好 42 <eps> @ Ä"
+    },
+    {
+      "reference": "好 @ a <eps> @ (noise) A A",
+      "hypothesis": "A (noise) 你 A ä 42 b b 你"
+    },
+    {
+      "reference": "(noise) (noise) Ä @ a b b (noise) 好",
+      "hypothesis": "好 你 A (noise) 你 A 42 @"
+    },
+    {
+      "reference": "42",
+      "hypothesis": "A @ Ä @ @ Ä Ä ä"
+    },
+    {
+      "reference": "42 @ 42 b <eps> @",
+      "hypothesis": "<eps> <eps> A <eps> 42 b"
+    },
+    {
+      "reference": "42 b A A ä <eps> 42 a 好",
+      "hypothesis": "@ 你 A 你"
+    },
+    {
+      "reference": "你 好 好 42 @",
+      "hypothesis": "你 b @"
+    },
+    {
+      "reference": "你 b a ä @ (noise) <eps>",
+      "hypothesis": "(noise) 你 Ä @ ä A"
+    },
+    {
+      "reference": "Ä 好",
+      "hypothesis": "你 (noise) 42 b a a ä"
+    },
+    {
+      "reference": "a @ (noise) (noise)",
+      "hypothesis": "b @ ä"
+    },
+    {
+      "reference": "ä 你 (noise) <eps> A",
+      "hypothesis": "a <eps> 好"
+    },
+    {
+      "reference": "(noise) <eps> 好 ä 你 <eps> b",
+      "hypothesis": "ä @ b 你 Ä 你 (noise)"
+    },
+    {
+      "reference": "b (noise)",
+      "hypothesis": "ä b 你 (noise) b b"
+    },
+    {
+      "reference": "你 @ ä",
+      "hypothesis": "Ä"
+    },
+    {
+      "reference": "42 ä 42 你 Ä b (noise) 42",
+      "hypothesis": "a a a"
+    },
+    {
+      "reference": "(noise) Ä (noise) @ 你 (noise)",
+      "hypothesis": ""
+    },
+    {
+      "reference": "b 你 @ A ä ä 好",
+      "hypothesis": "Ä"
+    },
+    {
+      "reference": "ä (noise) @ a b 你 ä",
+      "hypothesis": "好 A 好 ä A b @ a @"
+    },
+    {
+      "reference": "<eps> @",
+      "hypothesis": "a 42 @ <eps> 好 (noise) 42 好 你"
+    },
+    {
+      "reference": "(noise) @ (noise) ä @ (noise)",
+      "hypothesis": "@ 好 A <eps> Ä A"
+    },
+    {
+      "reference": "Ä 好 @ @ a",
+      "hypothesis": "(noise) 好 a ä a Ä A A b"
+    },
+    {
+      "reference": "42 42 Ä",
+      "hypothesis": "ä"
+    },
+    {
+      "reference": "<eps> @",
+      "hypothesis": "好 好 你 b (noise) 好 <eps> b"
+    },
+    {
+      "reference": "Ä (noise) <eps> (noise)",
+      "hypothesis": "你"
+    },
+    {
+      "reference": "@ a 你 (noise) ä b 好 你",
+      "hypothesis": "b 你 @ @ <eps> ä b"
+    },
+    {
+      "reference": "@ @",
+      "hypothesis": "ä a b 42 Ä"
+    },
+    {
+      "reference": "好 a A b b (noise) 好",
+      "hypothesis": "ä"
+    },
+    {
+      "reference": "42",
+      "hypothesis": ""
+    },
+    {
+      "reference": "42 b @ 好",
+      "hypothesis": "ä a (noise) A @ Ä (noise) 好 A"
+    },
+    {
+      "reference": "<eps> A (noise) b 42 a",
+      "hypothesis": "好 42"
+    },
+    {
+      "reference": "(noise) @ @ A ä",
+      "hypothesis": "<eps> (noise) 42 (noise) A ä 42"
+    },
+    {
+      "reference": "<eps> 42 (noise) 好 好",
+      "hypothesis": "a A A @ <eps> Ä a 42 A"
+    },
+    {
+      "reference": "ä A @ 你 好 A",
+      "hypothesis": "b b 42 42 b"
+    },
+    {
+      "reference": "ä Ä b 42 @ @",
+      "hypothesis": "ä 你 你 b ä (noise) @ (noise)"
+    },
+    {
+      "reference": "你 ä",
+      "hypothesis": "42 42"
+    },
+    {
+      "reference": "好 a a (noise) a 你 (noise) Ä",
+      "hypothesis": "ä 42 @ 42 ä 42 a ä b"
+    },
+    {
+      "reference": "A @ @ <eps> (noise)",
+      "hypothesis": "<eps>"
+    },
+    {
+      "reference": "Ä 你 <eps>",
+      "hypothesis": "a b 好 好 你"
+    },
+    {
+      "reference": "42 <eps> <eps> a b Ä b",
+      "hypothesis": ""
+    },
+    {
+      "reference": "b 好 <eps> ä 你 (noise) a ä A",
+      "hypothesis": ""
+    },
+    {
+      "reference": "b a a 你 <eps> Ä 好",
+      "hypothesis": "b ä A 42 ä 你 42 好 Ä"
+    },
+    {
+      "reference": "<eps> b (noise) 42",
+      "hypothesis": "好"
+    },
+    {
+      "reference": "42",
+      "hypothesis": "ä ä Ä a A Ä ä b"
+    },
+    {
+      "reference": "好 a a",
+      "hypothesis": "A A"
+    },
+    {
+      "reference": "@ Ä",
+      "hypothesis": "ä Ä Ä 42 A (noise) 你"
+    },
+    {
+      "reference": "@ 你",
+      "hypothesis": "A"
+    },
+    {
+      "reference": "b @ ä 你 @ 42 Ä 42 (noise)",
+      "hypothesis": "A b 你"
+    },
+    {
+      "reference": "b Ä 42 ä (noise) <eps>",
+      "hypothesis": "好 b Ä Ä 你"
+    },
+    {
+      "reference": "ä A b 你 (noise) 42 ä",
+      "hypothesis": "42 <eps> @ A 好 a A 42 <eps>"
+    },
+    {
+      "reference": "Ä (noise) ä",
+      "hypothesis": "A 42 (noise) @"
+    },
+    {
+      "reference": "Ä (noise) a @ (noise) a ä <eps> 42",
+      "hypothesis": "a ä a 42 42 A"
+    },
+    {
+      "reference": "ä 你",
+      "hypothesis": ""
+    },
+    {
+      "reference": "<eps> @ 好",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "b <eps> A Ä 你 (noise) (noise)",
+      "hypothesis": "(noise) 好"
+    },
+    {
+      "reference": "ä ä",
+      "hypothesis": "@ @ 42 ä"
+    },
+    {
+      "reference": "(noise) ä a b 好 <eps> ä 42",
+      "hypothesis": "a <eps> A @ Ä b 你 b 你"
+    },
+    {
+      "reference": "Ä (noise) 42 你 ä <eps> 42",
+      "hypothesis": "A 你 <eps> ä 42 好 <eps>"
+    },
+    {
+      "reference": "你",
+      "hypothesis": "a 42 42 b <eps>"
+    },
+    {
+      "reference": "ä Ä @ Ä b 42 你",
+      "hypothesis": "你 @ b a"
+    },
+    {
+      "reference": "Ä A <eps> a ä 好",
+      "hypothesis": "<eps> ä a A <eps> b"
+    },
+    {
+      "reference": "@ A 你 @ A @",
+      "hypothesis": ""
+    },
+    {
+      "reference": "好 Ä a a @ 你 42 你 <eps>",
+      "hypothesis": ""
+    },
+    {
+      "reference": "@",
+      "hypothesis": "(noise) <eps> ä @ a @ b"
+    },
+    {
+      "reference": "Ä 42 A <eps> 好 a 42",
+      "hypothesis": ""
+    },
+    {
+      "reference": "好 ä",
+      "hypothesis": "b b <eps> (noise)"
+    },
+    {
+      "reference": "a @",
+      "hypothesis": "ä @ ä a b Ä Ä ä"
+    },
+    {
+      "reference": "a b 你 A Ä 你 好 你",
+      "hypothesis": "Ä ä Ä A 你 好 (noise)"
+    },
+    {
+      "reference": "a 好 你 好 a 你",
+      "hypothesis": ""
+    },
+    {
+      "reference": "好 42",
+      "hypothesis": "你 A 好 a (noise)"
+    },
+    {
+      "reference": "<eps> 你 a a (noise) 42 (noise)",
+      "hypothesis": "Ä a 好 a 42 @ a a 好"
+    },
+    {
+      "reference": "@",
+      "hypothesis": "Ä @ <eps> Ä 好 A a"
+    },
+    {
+      "reference": "你 ä",
+      "hypothesis": "a a A ä a"
+    },
+    {
+      "reference": "A",
+      "hypothesis": "(noise) b 好 42 <eps> @ 你"
+    },
+    {
+      "reference": "42 42 A",
+      "hypothesis": "Ä <eps> 好 42 @ ä ä"
+    },
+    {
+      "reference": "ä (noise) 你 好 A A (noise) 你 Ä",
+      "hypothesis": "42"
+    },
+    {
+      "reference": "<eps> A A A 好 ä 好 A",
+      "hypothesis": ""
+    },
+    {
+      "reference": "@ (noise) b",
+      "hypothesis": "(noise) <eps> a A <eps> @ b 你 42"
+    },
+    {
+      "reference": "b a b 好 你",
+      "hypothesis": "你 42 a A Ä Ä a <eps>"
+    },
+    {
+      "reference": "A Ä",
+      "hypothesis": "a A a 好 <eps> a A A"
+    },
+    {
+      "reference": "ä 你 (noise) @ @ 你 b",
+      "hypothesis": "你 ä ä b Ä"
+    },
+    {
+      "reference": "好 ä 好 A Ä",
+      "hypothesis": "好 (noise)"
+    },
+    {
+      "reference": "好 <eps> (noise) Ä 好",
+      "hypothesis": "好 @ 42 ä b b"
+    },
+    {
+      "reference": "好 <eps> <eps> a 42 Ä 好 Ä 42",
+      "hypothesis": "你 你 你 42 (noise) A 好 A A"
+    },
+    {
+      "reference": "a <eps> 你 b",
+      "hypothesis": "b @ 好 你"
+    },
+    {
+      "reference": "@ ä Ä a",
+      "hypothesis": "Ä @ (noise) ä 好"
+    },
+    {
+      "reference": "好",
+      "hypothesis": "A Ä ä <eps> 好 <eps>"
+    },
+    {
+      "reference": "<eps> Ä <eps> <eps>",
+      "hypothesis": "@ 好 (noise) b b b a A Ä"
+    },
+    {
+      "reference": "<eps> A ä <eps> A 你 <eps>",
+      "hypothesis": "A Ä"
+    },
+    {
+      "reference": "b ä Ä",
+      "hypothesis": "<eps> 你 a"
+    },
+    {
+      "reference": "(noise) 好 a 42 ä <eps>",
+      "hypothesis": "好 A b a Ä 你 @ b"
+    },
+    {
+      "reference": "ä 好 你 b A A",
+      "hypothesis": ""
+    },
+    {
+      "reference": "a a 你 A 好",
+      "hypothesis": "ä b b 你 a a ä Ä (noise)"
+    },
+    {
+      "reference": "(noise) a <eps> b A A b a",
+      "hypothesis": "@ a a b 好 <eps> b ä"
+    },
+    {
+      "reference": "b @ (noise) a b",
+      "hypothesis": "Ä a (noise) 你 a"
+    },
+    {
+      "reference": "Ä a 42 @",
+      "hypothesis": "b <eps> <eps> a A b"
+    },
+    {
+      "reference": "ä",
+      "hypothesis": "b a @ A 你 A ä A @"
+    },
+    {
+      "reference": "ä <eps> 你 42 A Ä b",
+      "hypothesis": ""
+    },
+    {
+      "reference": "Ä A 42 你 b @ 你 @ ä",
+      "hypothesis": "好 (noise) 好"
+    },
+    {
+      "reference": "@ b",
+      "hypothesis": "好 好 @ 好 Ä b <eps>"
+    },
+    {
+      "reference": "Ä A 好",
+      "hypothesis": "ä b 42 (noise) A 好 <eps> (noise) A"
+    },
+    {
+      "reference": "b A",
+      "hypothesis": "@ 好 42 b"
+    },
+    {
+      "reference": "ä 42 ä ä Ä @",
+      "hypothesis": "b a a 42 <eps> Ä"
+    },
+    {
+      "reference": "A A ä ä <eps> ä <eps> ä",
+      "hypothesis": "42 你"
+    },
+    {
+      "reference": "42 <eps> a <eps> 好 @ @",
+      "hypothesis": ""
+    },
+    {
+      "reference": "A b (noise) 好 Ä",
+      "hypothesis": "<eps> @ 42 42 42 你 a"
+    },
+    {
+      "reference": "@ A <eps> <eps>",
+      "hypothesis": ""
+    },
+    {
+      "reference": "A 42 好 (noise) a 42 b Ä (noise)",
+      "hypothesis": "(noise) b 你"
+    },
+    {
+      "reference": "a (noise)",
+      "hypothesis": "ä @ 42 ä"
+    },
+    {
+      "reference": "<eps> 42 (noise) A 好 @ (noise) Ä",
+      "hypothesis": "a"
+    },
+    {
+      "reference": "<eps>",
+      "hypothesis": "Ä 你 ä b"
+    },
+    {
+      "reference": "你 你 (noise) ä A 42 @",
+      "hypothesis": "Ä"
+    },
+    {
+      "reference": "好 42 Ä a Ä Ä ä 好",
+      "hypothesis": "ä Ä 你 @ 你 a"
+    },
+    {
+      "reference": "你 A (noise) a ä 好 b a",
+      "hypothesis": ""
+    },
+    {
+      "reference": "(noise) Ä 42 ä (noise) (noise) @ Ä",
+      "hypothesis": "42 好 好 (noise) a 你 A Ä"
+    },
+    {
+      "reference": "@ 好",
+      "hypothesis": "b 42 (noise)"
+    },
+    {
+      "reference": "好 你 a @ 好",
+      "hypothesis": "b 42 42"
+    },
+    {
+      "reference": "(noise) ä @ 好",
+      "hypothesis": "<eps> ä 好 ä"
+    },
+    {
+      "reference": "a 你 Ä",
+      "hypothesis": "42 你 @ b b"
+    },
+    {
+      "reference": "A",
+      "hypothesis": "b ä"
+    },
+    {
+      "reference": "42 A 42 Ä",
+      "hypothesis": "A @ (noise) ä Ä b a ä 好"
+    },
+    {
+      "reference": "Ä A 42",
+      "hypothesis": "<eps> Ä ä 你 ä ä <eps> A"
+    },
+    {
+      "reference": "<eps> A 42",
+      "hypothesis": "ä 你"
+    },
+    {
+      "reference": "你 ä @",
+      "hypothesis": "你 Ä <eps> @ a 42"
+    },
+    {
+      "reference": "a ä 你 你 好 A <eps>",
+      "hypothesis": "b a 42"
+    },
+    {
+      "reference": "好 b @",
+      "hypothesis": "ä"
+    },
+    {
+      "reference": "好 你 @",
+      "hypothesis": "@ (noise) A ä b Ä @ 42 你"
+    },
+    {
+      "reference": "Ä ä",
+      "hypothesis": "42 42 b"
+    },
+    {
+      "reference": "ä A Ä ä 你",
+      "hypothesis": "ä"
+    },
+    {
+      "reference": "(noise) @ 好 <eps> 好 好 <eps> <eps>",
+      "hypothesis": "(noise) b A b"
+    },
+    {
+      "reference": "a",
+      "hypothesis": "<eps> 你 a <eps> A"
+    },
+    {
+      "reference": "b <eps> ä ä 好 A",
+      "hypothesis": "A b a 你 A 好 a @"
+    },
+    {
+      "reference": "A 好 <eps>",
+      "hypothesis": "42"
+    },
+    {
+      "reference": "a",
+      "hypothesis": "Ä A @"
+    },
+    {
+      "reference": "好 @ @ a b @ 你 好",
+      "hypothesis": "@ 好"
+    },
+    {
+      "reference": "@ ä 你 42 b ä",
+      "hypothesis": "b @ ä"
+    },
+    {
+      "reference": "(noise)",
+      "hypothesis": "<eps> ä"
+    },
+    {
+      "reference": "A 好",
+      "hypothesis": "<eps> 好 好 @ (noise) <eps> A 你 @"
+    },
+    {
+      "reference": "你 好 A b a",
+      "hypothesis": "@ 好 42 a ä"
+    },
+    {
+      "reference": "<eps> ä A (noise) 42 @ ä ä",
+      "hypothesis": "<eps> @ A 42 a <eps> @ @ 你"
+    },
+    {
+      "reference": "ä",
+      "hypothesis": "<eps> 42 好 Ä <eps>"
+    },
+    {
+      "reference": "42 A Ä (noise)",
+      "hypothesis": "你 ä (noise) 好 Ä Ä 好"
+    },
+    {
+      "reference": "ä 42 a A 42",
+      "hypothesis": "A <eps> a 42 b Ä <eps> <eps>"
+    },
+    {
+      "reference": "A 你 (noise) Ä",
+      "hypothesis": "42 (noise) (noise)"
+    },
+    {
+      "reference": "Ä (noise) (noise) ä 好",
+      "hypothesis": "(noise) 42 (noise) 42"
+    },
+    {
+      "reference": "(noise) @",
+      "hypothesis": "b <eps> A (noise) @ Ä A"
+    },
+    {
+      "reference": "A 你",
+      "hypothesis": "42 @ 好 a (noise) b A"
+    },
+    {
+      "reference": "@ a <eps>",
+      "hypothesis": "b a"
+    },
+    {
+      "reference": "42 ä 42 a @",
+      "hypothesis": "A"
+    },
+    {
+      "reference": "Ä <eps> ä <eps> ä b a <eps>",
+      "hypothesis": "@ 你 42 <eps> b 你 @"
+    },
+    {
+      "reference": "你 (noise) 42 好",
+      "hypothesis": "@ (noise) 42 a ä a Ä b"
+    },
+    {
+      "reference": "b (noise) b 42 你 <eps> b",
+      "hypothesis": "A 好"
+    },
+    {
+      "reference": "(noise) a b 好 好",
+      "hypothesis": "@ @ 好 好 Ä 你"
+    },
+    {
+      "reference": "你 b 你 <eps> (noise) 你 <eps>",
+      "hypothesis": "Ä <eps> Ä ä (noise) 你 ä A"
+    },
+    {
+      "reference": "你 42 b 你 <eps> Ä",
+      "hypothesis": "a Ä 好 ä <eps> b 你 A"
+    },
+    {
+      "reference": "你 Ä 好 Ä 42 b b a",
+      "hypothesis": "<eps> b a a b @ a"
+    },
+    {
+      "reference": "ä A b",
+      "hypothesis": ""
+    },
+    {
+      "reference": "ä 42 A ä ä <eps>",
+      "hypothesis": "ä ä (noise) (noise)"
+    },
+    {
+      "reference": "你 (noise) A",
+      "hypothesis": ""
+    },
+    {
+      "reference": "好 你 b (noise) (noise) A b <eps>",
+      "hypothesis": "A <eps> (noise) 你 好"
+    },
+    {
+      "reference": "A Ä Ä @",
+      "hypothesis": ""
+    },
+    {
+      "reference": "你 你 42",
+      "hypothesis": ""
+    },
+    {
+      "reference": "好",
+      "hypothesis": "<eps> <eps> 42 你 ä"
+    },
+    {
+      "reference": "A 42 @ ä b 42",
+      "hypothesis": "Ä (noise) @ ä 好"
+    },
+    {
+      "reference": "@ A",
+      "hypothesis": "a 你 42 好 a 好 <eps> A b"
+    },
+    {
+      "reference": "A 好 @",
+      "hypothesis": "Ä 42 Ä 好 ä 你 好 42 ä"
+    },
+    {
+      "reference": "@ 好 ä @ 好 @ 42 A A",
+      "hypothesis": "好 @"
+    },
+    {
+      "reference": "<eps> A",
+      "hypothesis": "好 Ä a <eps> Ä"
+    },
+    {
+      "reference": "Ä a b 42 (noise) (noise) a (noise) 好",
+      "hypothesis": "<eps> a (noise) @ @ Ä 你"
+    },
+    {
+      "reference": "好 42 42 a ä ä",
+      "hypothesis": "a"
+    },
+    {
+      "reference": "ä a 42 A Ä ä Ä 42",
+      "hypothesis": "Ä <eps> A 你 42 A"
+    },
+    {
+      "reference": "好 (noise) 42 b",
+      "hypothesis": "ä b"
+    },
+    {
+      "reference": "你",
+      "hypothesis": "ä (noise) Ä 好"
+    },
+    {
+      "reference": "ä 你 a 42 a <eps>",
+      "hypothesis": "好"
+    },
+    {
+      "reference": "42 ä a Ä <eps> 你",
+      "hypothesis": "b Ä 你 @ ä"
+    },
+    {
+      "reference": "(noise) A",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "你 好 (noise) 好 <eps>",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "Ä",
+      "hypothesis": "a 你"
+    },
+    {
+      "reference": "(noise)",
+      "hypothesis": "<eps> (noise) 你 (noise)"
+    },
+    {
+      "reference": "a",
+      "hypothesis": "Ä a 42 @"
+    },
+    {
+      "reference": "A 好 (noise) ä A 你 好 @",
+      "hypothesis": "a (noise) a Ä 42 A (noise) 你"
+    },
+    {
+      "reference": "ä",
+      "hypothesis": "a a <eps> 你 Ä a"
+    },
+    {
+      "reference": "A 42 a (noise) 你",
+      "hypothesis": "(noise) <eps> b 好 你 @ 42"
+    },
+    {
+      "reference": "b Ä 42 ä <eps> <eps> 好 ä",
+      "hypothesis": "<eps> 42 (noise) A ä 42 A 好"
+    },
+    {
+      "reference": "b <eps> a 好 Ä A b <eps>",
+      "hypothesis": "Ä ä a <eps> Ä b 42"
+    },
+    {
+      "reference": "你",
+      "hypothesis": "b"
+    },
+    {
+      "reference": "好 Ä ä A b ä",
+      "hypothesis": "<eps> Ä a 42 ä b a <eps>"
+    },
+    {
+      "reference": "Ä a",
+      "hypothesis": "A A"
+    },
+    {
+      "reference": "好 (noise) ä ä (noise) ä Ä Ä",
+      "hypothesis": "好 a ä @ (noise) 42"
+    },
+    {
+      "reference": "Ä @ A",
+      "hypothesis": ""
+    },
+    {
+      "reference": "好 @ (noise) ä @ 好 A A Ä",
+      "hypothesis": "42 42 b 42 好 b a Ä"
+    },
+    {
+      "reference": "Ä b (noise) (noise) A b <eps>",
+      "hypothesis": "a <eps> 好 ä"
+    },
+    {
+      "reference": "a (noise) @ 42",
+      "hypothesis": "A b (noise) <eps> a @ <eps>"
+    },
+    {
+      "reference": "@ (noise) <eps> @ ä 42",
+      "hypothesis": "42 ä A"
+    },
+    {
+      "reference": "b",
+      "hypothesis": "b"
+    },
+    {
+      "reference": "@ @ ä A 42 你 @ (noise)",
+      "hypothesis": "42 b @ <eps> b a b ä 好"
+    },
+    {
+      "reference": "<eps> (noise) Ä A",
+      "hypothesis": "A a <eps> @ <eps> ä b b"
+    },
+    {
+      "reference": "Ä b ä 42 好 Ä Ä 你",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "你",
+      "hypothesis": "(noise) ä A ä"
+    },
+    {
+      "reference": "ä 你 (noise) A a Ä 42",
+      "hypothesis": "好 @ 你 <eps> b"
+    },
+    {
+      "reference": "<eps> a 好 Ä Ä 42",
+      "hypothesis": "@ <eps> a ä 42 ä ä <eps> <eps>"
+    },
+    {
+      "reference": "b <eps> 你 ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "@",
+      "hypothesis": "A A"
+    },
+    {
+      "reference": "你 你 <eps> A ä A Ä @",
+      "hypothesis": "(noise) A"
+    },
+    {
+      "reference": "好 42 <eps>",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "42 42",
+      "hypothesis": "你 <eps> a 你 (noise) 42"
+    },
+    {
+      "reference": "@ A b",
+      "hypothesis": "ä 你 42"
+    },
+    {
+      "reference": "a <eps> (noise) 42 42 a 你",
+      "hypothesis": "(noise) 42 A Ä A <eps>"
+    },
+    {
+      "reference": "42 @ b 你 42 好",
+      "hypothesis": "你 你"
+    },
+    {
+      "reference": "Ä <eps>",
+      "hypothesis": "好 b 42 ä 42"
+    },
+    {
+      "reference": "你 @ (noise) Ä A Ä ä Ä",
+      "hypothesis": "好 a A b 好"
+    },
+    {
+      "reference": "@ ä ä A 好",
+      "hypothesis": "@ <eps>"
+    },
+    {
+      "reference": "a Ä <eps> a",
+      "hypothesis": "(noise) @ ä @ <eps> b 好"
+    },
+    {
+      "reference": "42 <eps> 42 你 @ 好",
+      "hypothesis": "你 你 a A 你 a (noise) A 好"
+    },
+    {
+      "reference": "你 (noise)",
+      "hypothesis": "你 A a"
+    },
+    {
+      "reference": "b 42 A 你 Ä 42 (noise) A <eps>",
+      "hypothesis": "Ä ä Ä b b ä A 你 b"
+    },
+    {
+      "reference": "Ä a <eps> A 你 a b A a",
+      "hypothesis": "<eps> b"
+    },
+    {
+      "reference": "(noise) <eps> Ä <eps> @ 42 @ <eps> Ä",
+      "hypothesis": "你"
+    },
+    {
+      "reference": "b a Ä @ (noise) 好 (noise) a 你",
+      "hypothesis": ""
+    },
+    {
+      "reference": "@ <eps> @ Ä A ä A 42",
+      "hypothesis": "ä A a (noise) (noise) @ a (noise)"
+    },
+    {
+      "reference": "你",
+      "hypothesis": "a 你 42 A ä b ä"
+    },
+    {
+      "reference": "(noise) 好 你 你 A a 42 你 你",
+      "hypothesis": "你 <eps> ä"
+    },
+    {
+      "reference": "好 <eps> 你 A 好 42 A a A",
+      "hypothesis": "b b 42 你 A a Ä (noise) @"
+    },
+    {
+      "reference": "a (noise) (noise) a ä",
+      "hypothesis": "b ä A ä A"
+    },
+    {
+      "reference": "a <eps> (noise) 好 你 ä",
+      "hypothesis": "你 A a"
+    },
+    {
+      "reference": "ä",
+      "hypothesis": "Ä (noise) (noise) 好 Ä"
+    },
+    {
+      "reference": "b 好 <eps> 42 (noise) 42",
+      "hypothesis": "42"
+    },
+    {
+      "reference": "ä Ä ä 你 <eps>",
+      "hypothesis": ""
+    },
+    {
+      "reference": "<eps> <eps> Ä (noise) 你 b 好 <eps> Ä",
+      "hypothesis": "A 你"
+    },
+    {
+      "reference": "(noise) @ A",
+      "hypothesis": "b"
+    },
+    {
+      "reference": "42 (noise) ä A",
+      "hypothesis": "ä A @ b <eps> A <eps>"
+    },
+    {
+      "reference": "A @ ä 42",
+      "hypothesis": "42 ä a A"
+    },
+    {
+      "reference": "Ä a 好 你 (noise) 42",
+      "hypothesis": ""
+    },
+    {
+      "reference": "<eps> @ 42 ä 你 A ä @ ä",
+      "hypothesis": "b ä <eps> <eps>"
+    },
+    {
+      "reference": "(noise) @ @ 42",
+      "hypothesis": "你 (noise) @ <eps> <eps> (noise) b Ä @"
+    },
+    {
+      "reference": "A b (noise)",
+      "hypothesis": "ä Ä @ b <eps> 好 ä"
+    },
+    {
+      "reference": "@ 你 b a ä",
+      "hypothesis": "@"
+    },
+    {
+      "reference": "A Ä b",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "(noise) A b A b 42 Ä A a",
+      "hypothesis": "ä"
+    },
+    {
+      "reference": "@",
+      "hypothesis": "b 你 好 你 A 好"
+    },
+    {
+      "reference": "(noise) 好 b ä Ä 好 <eps>",
+      "hypothesis": "42 42 b b @ <eps> 你"
+    },
+    {
+      "reference": "ä A @ 好 @ @ A b",
+      "hypothesis": "(noise) A"
+    },
+    {
+      "reference": "a a Ä (noise) @ Ä",
+      "hypothesis": "Ä A"
+    },
+    {
+      "reference": "b Ä (noise) (noise) 好 a A 你 你",
+      "hypothesis": "(noise)"
+    },
+    {
+      "reference": "a Ä a @ 42 b 你 (noise) A",
+      "hypothesis": "ä a Ä A"
+    },
+    {
+      "reference": "你 你",
+      "hypothesis": "@ Ä"
+    },
+    {
+      "reference": "(noise) <eps> b 你 @",
+      "hypothesis": "<eps> 你 b <eps> Ä <eps>"
+    },
+    {
+      "reference": "<eps> 42 Ä 42 a b ä <eps>",
+      "hypothesis": "好 @ (noise)"
+    },
+    {
+      "reference": "Ä 你 a b Ä 好 好",
+      "hypothesis": "你 A A ä 你 <eps> Ä"
+    },
+    {
+      "reference": "42 <eps>",
+      "hypothesis": "(noise) A ä b <eps> A 42 ä"
+    },
+    {
+      "reference": "(noise)",
+      "hypothesis": "42 <eps> A a a b Ä <eps> ä"
+    },
+    {
+      "reference": "b 你 好 <eps> @ a 42 42",
+      "hypothesis": "你 你 42 你 Ä Ä 42 <eps>"
+    },
+    {
+      "reference": "Ä 好 ä 42 你 (noise)",
+      "hypothesis": "Ä Ä b @ b"
+    },
+    {
+      "reference": "42 b Ä A a @ A",
+      "hypothesis": "a"
+    },
+    {
+      "reference": "(noise) @ Ä @ ä",
+      "hypothesis": "Ä a"
+    },
+    {
+      "reference": "ä a 好 ä",
+      "hypothesis": "A 好 <eps>"
+    },
+    {
+      "reference": "<eps> 42",
+      "hypothesis": "42 ä 好 a 你"
+    },
+    {
+      "reference": "a @ <eps> a A a a",
+      "hypothesis": "a 好 b Ä ä ä 42 你 好"
+    },
+    {
+      "reference": "(noise)",
+      "hypothesis": "ä a (noise) 42 <eps> 42 你"
+    },
+    {
+      "reference": "(noise) Ä 你 <eps> Ä",
+      "hypothesis": "a ä 42"
+    },
+    {
+      "reference": "好 42 好 42 (noise) Ä",
+      "hypothesis": "(noise) b 好 ä 好 42 好 你"
+    },
+    {
+      "reference": "b (noise) ä 你 ä ä ä",
+      "hypothesis": "a a A @ 好 ä a"
+    },
+    {
+      "reference": "<eps> ä",
+      "hypothesis": "<eps> b A 你 @ 你 你 好"
+    },
+    {
+      "reference": "A 42 @",
+      "hypothesis": "好 a @ A 42"
+    },
+    {
+      "reference": "A A Ä (noise) b Ä A (noise)",
+      "hypothesis": ""
+    },
+    {
+      "reference": "@ A @ a 好 b",
+      "hypothesis": "ä 好 ä Ä"
+    },
+    {
+      "reference": "你 (noise) ä 你 a 你 42",
+      "hypothesis": "Ä 42 你 你 你 @ 42 Ä"
+    },
+    {
+      "reference": "<eps> 42 你 a 42 ä",
+      "hypothesis": "<eps> ä A"
+    },
+    {
+      "reference": "好",
+      "hypothesis": "42 好 @ 你 b @ <eps> <eps>"
+    },
+    {
+      "reference": "A ä 42 (noise)",
+      "hypothesis": ""
+    },
+    {
+      "reference": "<eps>",
+      "hypothesis": "ä 你 b 好 b 好 @ A <eps>"
+    },
+    {
+      "reference": "42 好",
+      "hypothesis": "A @ 好 (noise) a a a"
+    },
+    {
+      "reference": "(noise) A a b (noise) @ 好 好 你",
+      "hypothesis": "b @ 好 <eps> 42 @ <eps> Ä b"
+    },
+    {
+      "reference": "@ 好",
+      "hypothesis": ""
+    },
+    {
+      "reference": "a 你 你 你 b <eps> <eps> 你",
+      "hypothesis": ""
+    },
+    {
+      "reference": "a 你 ä 42 你 你 b",
+      "hypothesis": "42 (noise) A A 好 (noise) 42"
+    },
+    {
+      "reference": "a 好 <eps> b b b A 42 a",
+      "hypothesis": "Ä 好"
+    },
+    {
+      "reference": "好 A a Ä ä",
+      "hypothesis": "(noise) a"
+    },
+    {
+      "reference": "好 好 A A 你 你",
+      "hypothesis": "<eps> a 你 好 A 你"
+    },
+    {
+      "reference": "ä a A A A Ä",
+      "hypothesis": "@ <eps>"
+    },
+    {
+      "reference": "A 好 Ä a ä 你 b",
+      "hypothesis": "<eps> A Ä <eps> 42 b <eps> <eps>"
+    },
+    {
+      "reference": "<eps> 你 b ä ä <eps> ä",
+      "hypothesis": "a A ä (noise)"
+    },
+    {
+      "reference": "a b a",
+      "hypothesis": "ä <eps> 42 你 ä b"
+    },
+    {
+      "reference": "ä @ @",
+      "hypothesis": "(noise) 好 @ a A 好"
+    },
+    {
+      "reference": "b b @",
+      "hypothesis": "ä a Ä @ 好"
+    },
+    {
+      "reference": "@ 你",
+      "hypothesis": "好 A Ä b"
+    },
+    {
+      "reference": "b 42 a 你 (noise) b 你 @ A",
+      "hypothesis": "A a 42 <eps> @ a 你"
+    },
+    {
+      "reference": "@ @ A <eps> 好 a 你",
+      "hypothesis": "好 42"
+    },
+    {
+      "reference": "42 a 好 42",
+      "hypothesis": ""
+    },
+    {
+      "reference": "42 ä",
+      "hypothesis": "a 42 <eps> (noise) Ä b"
+    },
+    {
+      "reference": "你 你 (noise) a",
+      "hypothesis": "42 ä 好 @ 好 Ä"
+    },
+    {
+      "reference": "好 <eps> 42",
+      "hypothesis": "A @ 你 好"
+    },
+    {
+      "reference": "好 你 (noise) 42",
+      "hypothesis": "你 (noise) Ä 你 好 (noise) ä"
+    },
+    {
+      "reference": "你 ä @ ä ä @ b",
+      "hypothesis": ""
+    },
+    {
+      "reference": "b",
+      "hypothesis": "好 A 42 好 @"
+    },
+    {
+      "reference": "A A <eps> Ä A",
+      "hypothesis": "a a ä 你 @ 好 ä"
+    },
+    {
+      "reference": "(noise) @ <eps> 好 b (noise)",
+      "hypothesis": "(noise) 42 (noise)"
+    },
+    {
+      "reference": "a b b Ä Ä",
+      "hypothesis": "Ä 42 @ A <eps> A"
+    },
+    {
+      "reference": "a @ (noise)",
+      "hypothesis": ""
+    },
+    {
+      "reference": "42 <eps> 你 <eps> @ b <eps> @ 42",
+      "hypothesis": "(noise) 你 a b b @ <eps> A"
+    },
+    {
+      "reference": "a 好 (noise) <eps> <eps> ä (noise) b",
+      "hypothesis": "A <eps> a 好 ä A"
+    },
+    {
+      "reference": "42 好 你 <eps> ä",
+      "hypothesis": "ä 好 (noise) 好 <eps> ä A <eps> 好"
+    },
+    {
+      "reference": "A @ (noise) (noise) 你",
+      "hypothesis": "42"
+    },
+    {
+      "reference": "ä 42 @ 42",
+      "hypothesis": "<eps>"
+    },
+    {
+      "reference": "你 (noise) 你 b (noise) @ <eps>",
+      "hypothesis": "你 <eps> 好 Ä (noise)"
+    },
+    {
+      "reference": "b @",
+      "hypothesis": "A 好 42 ä 42 A 你"
+    },
+    {
+      "reference": "a A ä 42 @ <eps> 好 A",
+      "hypothesis": "Ä <eps> a a @ b"
+    },
+    {
+      "reference": "b b Ä",
+      "hypothesis": ""
+    },
+    {
+      "reference": "A A 你 (noise) 你 Ä <eps> 42",
+      "hypothesis": "(noise) ä @ A b"
+    },
+    {
+      "reference": "@",
+      "hypothesis": ""
+    },
+    {
+      "reference": "42 @ (noise) 你 @ ä",
+      "hypothesis": "42 b A b a @"
+    },
+    {
+      "reference": "A ä b b 42 @ A",
+      "hypothesis": "42 Ä Ä 好 b (noise) (noise) 好"
+    },
+    {
+      "reference": "42 ä A 42 (noise) @ (noise)",
+      "hypothesis": "Ä a 你 42 你"
+    },
+    {
+      "reference": "@ 好 a 好 b 你 好 (noise)",
+      "hypothesis": "b"
+    },
+    {
+      "reference": "好 A",
+      "hypothesis": "ä ä 好 A Ä a 42 b"
+    },
+    {
+      "reference": "42 42",
+      "hypothesis": "好 a Ä ä Ä 42 A <eps>"
+    },
+    {
+      "reference": "ä A a 好 (noise)",
+      "hypothesis": "A a 你 a <eps> Ä"
+    },
+    {
+      "reference": "ä ä Ä a ä",
+      "hypothesis": "<eps> <eps> 你 42 (noise) 好 ä 42"
+    },
+    {
+      "reference": "ä Ä Ä b Ä @ 你 A Ä",
+      "hypothesis": "42 A b 你 ä"
+    },
+    {
+      "reference": "42 A A A ä <eps> 好 a",
+      "hypothesis": "(noise) Ä b a 42"
+    },
+    {
+      "reference": "ä b (noise)",
+      "hypothesis": "a"
+    },
+    {
+      "reference": "A <eps> A (noise) 你 @ b @",
+      "hypothesis": "(noise) A Ä ä @ b"
+    },
+    {
+      "reference": "<eps> a",
+      "hypothesis": "ä 你 Ä @ (noise)"
+    },
+    {
+      "reference": "<eps> Ä 好 (noise) <eps> Ä",
+      "hypothesis": "a ä Ä"
+    },
+    {
+      "reference": "b a 好 b",
+      "hypothesis": "好"
+    },
+    {
+      "reference": "@ 42 b 你 Ä @ 好 <eps>",
+      "hypothesis": "你 @ A a"
+    },
+    {
+      "reference": "A ä A 你 a 好 @",
+      "hypothesis": "你 b (noise) 42 <eps> 好 Ä <eps> a"
+    },
+    {
+      "reference": "你 b 42 (noise) ä ä a @",
+      "hypothesis": "好 <eps>"
+    },
+    {
+      "reference": "(noise) @ 42 42 A 42 你",
+      "hypothesis": "ä (noise)"
+    },
+    {
+      "reference": "ä",
+      "hypothesis": "b b a A (noise)"
+    },
+    {
+      "reference": "A",
+      "hypothesis": "b 42 b b"
+    },
+    {
+      "reference": "{a / b}",
+      "hypothesis": "x"
+    },
+    {
+      "reference": "{a b / c}",
+      "hypothesis": "x"
+    },
+    {
+      "reference": "{a / @} b",
+      "hypothesis": "b"
+    },
+    {
+      "reference": "{a / b} c",
+      "hypothesis": "b c"
+    },
+    {
+      "reference": "x",
+      "hypothesis": "{a / b}"
+    },
+    {
+      "reference": "{ab / cd}",
+      "hypothesis": "cd"
+    },
+    {
+      "reference": "{a / {b / c}} d",
+      "hypothesis": "c d"
+    },
+    {
+      "reference": "a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b ",
+      "hypothesis": "b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a "
+    },
+    {
+      "reference": "a0 a1 a2 a3 a4 a5 a6 a7 a8 a9 a10 a11 a12 a13 a14 a15 a16 a17 a18 a19 a20 a21 a22 a23 a24 a25 a26 a27 a28 a29 a30 a31 a32 a33 a34 a35 a36 a37 a38 a39 a40 a41 a42 a43 a44 a45 a46 a47 a48 a49 a50 a51 a52 a53 a54 a55 a56 a57 a58 a59 a60 a61 a62 a63 a64 a65 a66 a67 a68 a69 a70 a71 a72 a73 a74 a75 a76 a77 a78 a79",
+      "hypothesis": "b0 b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 b11 b12 b13 b14 b15 b16 b17 b18 b19 b20 b21 b22 b23 b24 b25 b26 b27 b28 b29 b30 b31 b32 b33 b34 b35 b36 b37 b38 b39 b40 b41 b42 b43 b44 b45 b46 b47 b48 b49 b50 b51 b52 b53 b54 b55 b56 b57 b58 b59 b60 b61 b62 b63 b64 b65 b66 b67 b68 b69 b70 b71 b72 b73 b74 b75 b76 b77 b78 b79"
+    },
+    {
+      "reference": "Hello, WORLD!",
+      "hypothesis": "hello world"
+    },
+    {
+      "reference": "İ I Ä É Σ Я Ａ",
+      "hypothesis": "i i ä é σ я ａ"
+    },
+    {
+      "reference": "你好　世界",
+      "hypothesis": "你好世界"
+    },
+    {
+      "reference": "👩‍💻",
+      "hypothesis": "👩💻"
+    },
+    {
+      "reference": "café",
+      "hypothesis": "café"
+    },
+    {
+      "reference": "a-b 12.5",
+      "hypothesis": "ab 12.5"
+    },
+    {
+      "reference": "a\n\t b",
+      "hypothesis": "A B"
+    },
+    {
+      "reference": "a@b",
+      "hypothesis": "ab"
+    },
+    {
+      "reference": "(a) b",
+      "hypothesis": "b"
+    },
+    {
+      "reference": "{a / @} b",
+      "hypothesis": "b"
+    }
+  ],
+  "expected": {
+    "wer": {
+      "sha256": "8a749faf25a831dcfca3918b0406c86a26d8e1d272c77f7abb5a4b41b8a337f9",
+      "summary": {
+        "ref_words": 4845,
+        "hyp_words": 4539,
+        "correct": 1237,
+        "substitutions": 1675,
+        "deletions": 1933,
+        "insertions": 1627,
+        "sentence_count": 1083,
+        "sentence_errors": 1063,
+        "wer": 108.04953560371517,
+        "accuracy": -8.04953560371517
+      }
+    },
+    "cer": {
+      "sha256": "423a09b8def6f484c90c9f93cb579a1d5287dd001d1ba124edaa780fb300e69d",
+      "summary": {
+        "ref_words": 10073,
+        "hyp_words": 9248,
+        "correct": 2820,
+        "substitutions": 2562,
+        "deletions": 4691,
+        "insertions": 3866,
+        "sentence_count": 1083,
+        "sentence_errors": 1061,
+        "wer": 110.38419537377146,
+        "accuracy": -10.384195373771462
+      }
+    }
+  }
+}
