@@ -6,7 +6,7 @@ from pathlib import Path
 
 
 class ScliteError(RuntimeError):
-    """Raised when the sclite shared library reports an error."""
+    """Raised when the selected SCLITE backend cannot complete an operation."""
 
 
 class Format(IntEnum):
@@ -67,6 +67,39 @@ class ScliteCounts:
     sentence_errors: int
     wer: float
     accuracy: float
+
+
+def _counts(
+    correct=0, substitutions=0, deletions=0, insertions=0, sentences=0, errors=0
+):
+    ref = correct + substitutions + deletions
+    rate = (substitutions + deletions + insertions) / ref * 100 if ref else 0.0
+    return ScliteCounts(
+        ref,
+        correct + substitutions + insertions,
+        correct,
+        substitutions,
+        deletions,
+        insertions,
+        sentences,
+        errors,
+        rate,
+        100 - rate,
+    )
+
+
+def _record_counts(tokens):
+    from collections import Counter
+
+    labels = Counter(t.eval for t in tokens)
+    return _counts(
+        labels[1],
+        labels[2],
+        labels[8],
+        labels[4],
+        1,
+        int(labels[2] + labels[8] + labels[4] > 0),
+    )
 
 
 @dataclass(frozen=True, slots=True)
