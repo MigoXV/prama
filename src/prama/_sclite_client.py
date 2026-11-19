@@ -1,25 +1,38 @@
 from __future__ import annotations
 
-import ctypes
+import logging
 import os
 import threading
 import weakref
 from functools import wraps
-from typing import TYPE_CHECKING
+from pathlib import Path
+from typing import TYPE_CHECKING, Literal
 
 if TYPE_CHECKING:
     from prama._sclite_stream import ScliteStream
-from pathlib import Path
 
-from prama._sclite_native import (
-    RecordCallback,
-    CCounts,
-    COptions,
-    CToken,
-    CUtterance,
-    find_sclite_library,
-    load_sclite_library,
-)
+try:
+    import ctypes
+
+    from prama._sclite_native import (
+        CCounts,
+        COptions,
+        CToken,
+        CUtterance,
+        RecordCallback,
+        find_sclite_library,
+        load_sclite_library,
+    )
+except ImportError as exc:
+    _ctypes_error = exc
+
+    def find_sclite_library(lib_path=None):
+        raise ImportError("ctypes is unavailable") from _ctypes_error
+
+    def load_sclite_library(lib_path=None):
+        raise ImportError("ctypes is unavailable") from _ctypes_error
+
+
 from prama._sclite_types import (
     EVAL_LABELS,
     FORMAT_BY_NAME,
@@ -101,11 +114,48 @@ def _locked(method):
     return call
 
 
+Backend = Literal["auto", "native", "python"]
+_warning_lock = threading.Lock()
+_warned = set()
+
+
+def _warn_fallback(operation, error):
+    reason = (operation, type(error), str(error))
+    with _warning_lock:
+        if reason in _warned:
+            return
+        _warned.add(reason)
+    logging.getLogger("prama.sclite").warning(
+        "Native SCLITE unavailable for %s (%s). Using the Python backend.",
+        operation,
+        error,
+    )
+
+
 class ScliteClient:
-    def __init__(self, lib_path: str | Path | None = None) -> None:
+    def __init__(
+        self, lib_path: str | Path | None = None, *, backend: Backend = "auto"
+    ) -> None:
+        if backend not in ("auto", "native", "python"):
+            raise ValueError(f"invalid SCLITE backend: {backend}")
+        if backend == "python" and lib_path is not None:
+            raise ValueError("lib_path requires a native backend")
         self._lock = threading.RLock()
         self._streams = weakref.WeakSet()
-        self._lib, resolved_path = load_sclite_library(lib_path)
+        self._allow_fallback = backend == "auto" and lib_path is None
+        self._closed = False
+        self.backend = "python"
+        self.lib_path = None
+        if backend == "python":
+            return
+        try:
+            self._lib, resolved_path = load_sclite_library(lib_path)
+        except (OSError, AttributeError, ImportError) as error:
+            if not self._allow_fallback:
+                raise
+            _warn_fallback("alignment", error)
+            return
+        self.backend = "native"
         self.lib_path = (
             Path(resolved_path) if isinstance(resolved_path, Path) else resolved_path
         )
@@ -117,6 +167,7 @@ class ScliteClient:
         with self._lock:
             ctx = getattr(self, "_ctx", None)
             self._ctx = None
+            self._closed = True
             streams = list(self._streams)
         for stream in streams:
             stream.close()
@@ -147,6 +198,16 @@ class ScliteClient:
         _callback: RecordCallback | None = None,
     ) -> ScliteResult:
         self._ensure_open()
+        if self.backend == "python":
+            from prama._python_sclite.backend import score
+
+            return score(
+                ref_data,
+                hyp_data,
+                ref_format=ref_format,
+                hyp_format=hyp_format,
+                options=options,
+            )
         ref_bytes = _to_bytes(ref_data)
         hyp_bytes = _to_bytes(hyp_data)
         c_options, keepalive = self._build_options(options)
@@ -203,18 +264,29 @@ class ScliteClient:
         from prama._sclite_stream import ScliteStream
 
         self._ensure_open()
-        if not hasattr(self._lib, "sclite_align_texts_stream"):
-            raise ScliteError("this sclite library does not support streaming")
+        python_stream = self._use_python_stream()
         stream = ScliteStream(
-            self.lib_path,
+            None if python_stream else self.lib_path,
             ref_data,
             hyp_data,
+            backend="python" if python_stream else "native",
             ref_format=ref_format,
             hyp_format=hyp_format,
             options=options,
         )
         self._streams.add(stream)
         return stream
+
+    def _use_python_stream(self):
+        if self.backend == "python":
+            return True
+        if hasattr(self._lib, "sclite_align_texts_stream"):
+            return False
+        error = ScliteError("this sclite library does not support streaming")
+        if not self._allow_fallback:
+            raise error
+        _warn_fallback("streaming", error)
+        return True
 
     def iter_align_files(
         self,
@@ -285,7 +357,7 @@ class ScliteClient:
         return _decode(self._lib.sclite_context_error(self._ctx)) or "sclite failed"
 
     def _ensure_open(self) -> None:
-        if not getattr(self, "_ctx", None):
+        if self._closed:
             raise ScliteError("sclite client is closed")
 
 

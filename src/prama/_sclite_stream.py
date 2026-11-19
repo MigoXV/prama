@@ -1,15 +1,13 @@
-"""Bounded native callback bridge. Use a context manager for early termination."""
+"""Bounded alignment stream. Use a context manager for early termination."""
 
 from __future__ import annotations
 
-import ctypes
 from dataclasses import replace
 from queue import Empty, Full, Queue
 from threading import Event, Lock, Thread
 
 from prama._sclite_client import ScliteClient, ScliteResult, _decode
-from prama._sclite_native import CCounts, RecordCallback
-from prama._sclite_types import ScliteCounts, ScliteError, ScliteRecord
+from prama._sclite_types import ScliteError, ScliteRecord, _record_counts
 
 
 class _State:
@@ -20,8 +18,21 @@ class _State:
         self.result: ScliteResult | None = None
         self.error: BaseException | None = None
 
+    def deliver(self, event):
+        while not self.cancel.is_set():
+            try:
+                self.queue.put(event, timeout=0.05)
+                return
+            except Full:
+                pass
+        raise ScliteError("alignment cancelled")
 
-def _produce(state, lib_path, ref, hyp, kwargs):
+
+def _native_stream(state, client, ref, hyp, kwargs):
+    import ctypes
+
+    from prama._sclite_native import CCounts, RecordCallback
+
     sequence = 0
 
     def notify(_user, pointer, group, utterance):
@@ -39,22 +50,6 @@ def _produce(state, lib_path, ref, hyp, kwargs):
                     pointer, group, ctypes.byref(name), ctypes.byref(raw)
                 ):
                     raise ScliteError("cannot read streaming group")
-                c, s, d, i = (
-                    sum(t.eval == flag for t in tokens) for flag in (1, 2, 8, 4)
-                )
-                n = c + s + d
-                counts = ScliteCounts(
-                    n,
-                    c + s + i,
-                    c,
-                    s,
-                    d,
-                    i,
-                    1,
-                    int(s + d + i > 0),
-                    (s + d + i) / n * 100 if n else 0.0,
-                    100.0 - ((s + d + i) / n * 100 if n else 0.0),
-                )
                 event = ScliteRecord(
                     sequence,
                     group,
@@ -62,25 +57,34 @@ def _produce(state, lib_path, ref, hyp, kwargs):
                     _decode(name.value),
                     item,
                     tokens,
-                    counts,
+                    _record_counts(tokens),
                     view.summary(),
                 )
-            while not state.cancel.is_set():
-                try:
-                    state.queue.put(event, timeout=0.05)
-                    sequence += 1
-                    return 0
-                except Full:
-                    pass
-            return 1
+            state.deliver(event)
+            sequence += 1
+            return 0
         except BaseException as exc:
             state.error = exc
             return 1
 
+    return client.align_texts(ref, hyp, **kwargs, _callback=RecordCallback(notify))
+
+
+def _produce(state, lib_path, backend, ref, hyp, kwargs):
     try:
-        with ScliteClient(lib_path) as client:
-            callback = RecordCallback(notify)
-            state.result = client.align_texts(ref, hyp, **kwargs, _callback=callback)
+        with ScliteClient(lib_path, backend=backend) as client:
+            if client._use_python_stream():
+                from prama._python_sclite.backend import score
+
+                state.result = score(
+                    ref,
+                    hyp,
+                    **kwargs,
+                    deliver=state.deliver,
+                    cancelled=state.cancel.is_set,
+                )
+            else:
+                state.result = _native_stream(state, client, ref, hyp, kwargs)
     except BaseException as exc:
         if state.error is None:
             state.error = exc
@@ -95,11 +99,11 @@ class ScliteStream:
     the native final result is owned by this stream and closes with it.
     """
 
-    def __init__(self, lib_path, ref, hyp, **kwargs):
+    def __init__(self, lib_path, ref, hyp, *, backend="auto", **kwargs):
         self._state = _State()
         if kwargs.get("options") is not None:
             kwargs["options"] = replace(kwargs["options"])
-        self._args = (self._state, lib_path, ref, hyp, kwargs)
+        self._args = (self._state, lib_path, backend, ref, hyp, kwargs)
         self._thread: Thread | None = None
         self._closed = False
         self._exhausted = False

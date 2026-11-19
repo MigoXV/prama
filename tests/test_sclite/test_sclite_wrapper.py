@@ -166,6 +166,22 @@ def test_invalid_options_rejected(options):
             [],
         ),
         (
+            "lvc_hyp.ctm",
+            "lvc_hypc.ctm",
+            "ctm",
+            "ctm",
+            ScliteOptions(encoding="UTF-8", time_align=True),
+            ["-T"],
+        ),
+        (
+            "lvc_ref.stm",
+            "lvc_hypc.ctm",
+            "stm",
+            "ctm",
+            ScliteOptions(encoding="UTF-8", char_align_flags=1),
+            ["-c"],
+        ),
+        (
             "lvc_refe.stm",
             "lvc_hyp.ctm",
             "stm",

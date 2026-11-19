@@ -5,6 +5,7 @@ from pathlib import Path
 from types import TracebackType
 from typing import List, Optional
 
+from prama._sclite_client import Backend
 from prama.models import WerRecord, WerResult, WerToken, WerUtterance
 from prama.sclite import (
     Format,
@@ -21,9 +22,13 @@ CALI_ON = 1
 
 
 class Evaluator:
-    def __init__(self, lib_path: str | Path | None = None) -> None:
+    def __init__(
+        self, lib_path: str | Path | None = None, *, backend: Backend = "auto"
+    ) -> None:
         self.lib_path = lib_path
-        self._client: ScliteClient | None = ScliteClient(lib_path=lib_path)
+        self._client: ScliteClient | None = ScliteClient(
+            lib_path=lib_path, backend=backend
+        )
 
     def close(self) -> None:
         if self._client is not None:

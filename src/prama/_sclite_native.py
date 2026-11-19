@@ -103,25 +103,42 @@ def candidate_lib_paths(explicit_path: str | Path | None) -> Iterable[str | Path
         yield system_path
 
 
-def find_sclite_library(lib_path: str | Path | None = None) -> str | Path:
-    checked: list[str] = []
+def _existing_libraries(lib_path):
+    checked = []
+    found = False
     for candidate in candidate_lib_paths(lib_path):
         checked.append(str(candidate))
-        if isinstance(candidate, Path):
-            if candidate.is_file():
-                return candidate
+        if isinstance(candidate, Path) and not candidate.is_file():
             continue
-        return candidate
-    raise FileNotFoundError(f"{LIB_FILENAME} not found. Checked: {', '.join(checked)}")
+        found = True
+        yield candidate
+    if not found:
+        raise FileNotFoundError(
+            f"{LIB_FILENAME} not found. Checked: {', '.join(checked)}"
+        )
+
+
+def find_sclite_library(lib_path: str | Path | None = None) -> str | Path:
+    return next(_existing_libraries(lib_path))
 
 
 def load_sclite_library(
     lib_path: str | Path | None = None,
 ) -> tuple[ctypes.CDLL, str | Path]:
-    resolved_path = find_sclite_library(lib_path)
-    library = ctypes.CDLL(str(resolved_path))
-    configure_library(library)
-    return library, resolved_path
+    # A broken discovered library should not hide a working packaged/system one.
+    first_error = None
+    for candidate in _existing_libraries(lib_path):
+        try:
+            library = ctypes.CDLL(str(candidate))
+            configure_library(library)
+            return library, candidate
+        except (OSError, AttributeError) as error:
+            if lib_path is not None:
+                raise
+            if first_error is None:
+                first_error = error
+    assert first_error is not None
+    raise first_error
 
 
 def configure_library(library: ctypes.CDLL) -> None:
