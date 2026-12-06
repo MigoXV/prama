@@ -3,11 +3,13 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
+import pytest
+
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 
-from prama.evaluator import Evaluator, get_cer, get_wer
+from prama.evaluator import Evaluator, get_cer, get_wer, iter_wer
 from prama.models import WerResult
 
 
@@ -28,6 +30,73 @@ def test_get_wer_evaluates_text_lists() -> None:
     assert result.groups[0].name == "(sample-a)"
     assert result.utterances[0].id == "(sample-a)"
     assert result.utterances[0].tokens[4].eval_label == "substitution"
+
+
+def test_get_wer_counts_each_han_character() -> None:
+    result = get_wer(["你好世界"], ["你好世"])
+
+    assert result.summary.ref_words == 4
+    assert result.summary.correct == 3
+    assert result.summary.deletions == 1
+    assert result.wer == 25.0
+
+
+def test_module_wer_can_disable_han_splitting() -> None:
+    references = ["你好世界"]
+    hypotheses = ["你好世"]
+
+    result = get_wer(references, hypotheses, split_han=False)
+    with iter_wer(references, hypotheses, split_han=False) as stream:
+        (record,) = list(stream)
+        assert stream.result() == result
+
+    assert result.summary.ref_words == 1
+    assert result.summary.substitutions == 1
+    assert result.wer == 100.0
+    assert record.counts == result.summary
+
+
+@pytest.mark.parametrize("backend", ["native", "python"])
+def test_evaluator_wer_can_use_presegmented_text(backend) -> None:
+    references = ["hello世界\t你好"]
+    hypotheses = ["hello世界 你"]
+
+    with Evaluator(backend=backend) as evaluator:
+        result = evaluator.get_wer(references, hypotheses, split_han=False)
+        with evaluator.iter_wer(references, hypotheses, split_han=False) as stream:
+            (record,) = list(stream)
+            assert stream.result() == result
+
+    assert result.summary.ref_words == 2
+    assert result.summary.correct == 1
+    assert result.summary.substitutions == 1
+    assert record.counts == result.summary
+    assert [token.ref_word for token in record.utterance.tokens] == [
+        "hello世界",
+        "你好",
+    ]
+
+
+@pytest.mark.parametrize("backend", ["native", "python"])
+def test_mixed_wer_tokenization_in_batch_and_stream(backend) -> None:
+    references = ["hello世界𠮷〇prama"]
+    hypotheses = ["hello 世 界吉〇 prama"]
+    utterance_ids = ["样例"]
+
+    with Evaluator(backend=backend) as evaluator:
+        result = evaluator.get_wer(references, hypotheses, utterance_ids)
+        with evaluator.iter_wer(references, hypotheses, utterance_ids) as stream:
+            (record,) = list(stream)
+            assert stream.result() == result
+
+    assert result.summary.ref_words == 6
+    assert result.summary.correct == 5
+    assert result.summary.substitutions == 1
+    assert record.counts == result.summary
+    assert record.utterance.id == "(样例)"
+    assert [token.ref_word for token in record.utterance.tokens] == [
+        "hello", "世", "界", "𠮷", "〇", "prama"
+    ]
 
 
 def test_evaluator_evaluates_text_lists() -> None:

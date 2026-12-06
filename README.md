@@ -50,6 +50,10 @@ print(result.summary.substitutions)
 print(result.utterances[0].tokens)
 ```
 
+`get_wer` 和 `iter_wer` 默认以 `split_han=True` 在参考文本和识别结果的每个汉字两侧补空格。中英混排时，`hello世界` 按 `hello 世 界` 计为三个单位。例如，参考文本为 `你好世界`、识别结果为 `你好世` 时，少了一个字，WER 为 25%。
+
+如果文本已经分词，可以传入 `split_han=False`，按输入中的空白划分词。例如，`get_wer(["你好 世界"], ["你好 世"], split_han=False)` 的参考文本有两个词，WER 为 50%。
+
 计算 CER：
 
 ```python
@@ -130,6 +134,8 @@ get_wer(
     references: list[str],
     hypotheses: list[str],
     utterance_ids: list[str] | None = None,
+    *,
+    split_han: bool = True,
 ) -> WerResult
 ```
 
@@ -148,6 +154,7 @@ get_cer(
 - `references`：参考文本列表。
 - `hypotheses`：识别结果文本列表。
 - `utterance_ids`：可选的 utterance ID 列表。未传入时自动生成 `utt0001`、`utt0002` 等 ID。
+- `split_han`：WER 的关键字参数，控制是否逐汉字分隔，默认为 `True`。
 
 输入约束：
 
@@ -273,6 +280,7 @@ print(result.report)
 ```
 
 - `iter_cer` 用法相同；复用评估器时调用 `Evaluator.iter_wer` / `iter_cer`。
+- 流式 WER 也支持 `split_han=False`，模块函数和 `Evaluator` 方法的参数一致。
 - 底层使用 `ScliteClient.iter_align_texts` / `iter_align_files`，参数与批量方法一致。事件额外提供时间、文件、channel、标签及完整 token 元数据。
 - 每条记录在原生对齐和元数据补齐后交付，按原生处理顺序输出；最终结果保持原有分组顺序。
 - 输入仍是完整文本或文本列表；流式能力针对结果输出，不改变原版分段或对齐算法。

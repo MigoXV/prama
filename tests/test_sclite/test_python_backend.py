@@ -8,8 +8,8 @@ from xml.etree import ElementTree
 import pytest
 
 from prama import _sclite_client as clients
-from prama.evaluator import Evaluator, get_wer
-from prama.sclite import Format, ScliteClient, ScliteError, ScliteOptions
+from prama.evaluator import get_wer
+from prama.sclite import Format, IdType, ScliteClient, ScliteError, ScliteOptions
 
 
 @pytest.mark.parametrize("metric", ["wer", "cer"])
@@ -19,26 +19,38 @@ def test_fixed_native_token_paths(metric):
     )
     cases = fixture["cases"]
     expected = fixture["expected"][metric]
-    with Evaluator(backend="python") as evaluator:
-        stream = getattr(evaluator, "iter_" + metric)(
-            [c["reference"] for c in cases], [c["hypothesis"] for c in cases]
+    # The fixture captures SCTK alignment on whitespace-tokenized input.
+    reference, hypothesis = (
+        "".join(
+            f"{' '.join(case[side].split())} (utt{index:04d})\n"
+            for index, case in enumerate(cases, 1)
         )
-        with stream:
-            payload = []
-            for record in stream:
-                summary = asdict(record.counts)
-                summary.pop("accuracy")
-                summary.pop("wer")
-                payload.append(
-                    dict(
-                        summary=summary,
-                        tokens=[
-                            dict(label=t.eval_label, ref=t.ref_word, hyp=t.hyp_word)
-                            for t in record.utterance.tokens
-                        ],
-                    )
+        for side in ("reference", "hypothesis")
+    )
+    options = ScliteOptions(
+        id_type=IdType.SP, encoding="UTF-8", char_align_flags=int(metric == "cer")
+    )
+    with (
+        ScliteClient(backend="python") as client,
+        client.iter_align_texts(
+            reference, hypothesis, ref_format="trn", hyp_format="trn", options=options
+        ) as stream,
+    ):
+        payload = []
+        for record in stream:
+            summary = asdict(record.counts)
+            summary.pop("accuracy")
+            summary.pop("wer")
+            payload.append(
+                dict(
+                    summary=summary,
+                    tokens=[
+                        dict(label=t.eval_label, ref=t.ref_word, hyp=t.hyp_word)
+                        for t in record.tokens
+                    ],
                 )
-            result = stream.result()
+            )
+        result_summary = stream.result().summary()
     digest = hashlib.sha256(
         json.dumps(
             payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")
@@ -47,9 +59,9 @@ def test_fixed_native_token_paths(metric):
     assert digest == expected["sha256"]
     for key, value in expected["summary"].items():
         measured = (
-            100 * result.summary.sentence_errors / len(cases)
+            100 * result_summary.sentence_errors / len(cases)
             if key == "ser"
-            else getattr(result.summary, key)
+            else getattr(result_summary, key)
         )
         assert measured == pytest.approx(value)
 

@@ -4,6 +4,7 @@ from itertools import zip_longest
 from pathlib import Path
 from types import TracebackType
 from typing import List, Optional
+from unicodedata import name as unicode_name
 
 from prama._sclite_client import Backend
 from prama.models import WerRecord, WerResult, WerToken, WerUtterance
@@ -57,6 +58,8 @@ class Evaluator:
         references: List[str],
         hypotheses: List[str],
         utterance_ids: Optional[List[str]] = None,
+        *,
+        split_han: bool = True,
     ) -> WerResult:
         return self._evaluate(
             references,
@@ -64,6 +67,7 @@ class Evaluator:
             utterance_ids=utterance_ids,
             metric="wer",
             char_align_flags=0,
+            split_han=split_han,
         )
 
     def get_cer(
@@ -78,6 +82,7 @@ class Evaluator:
             utterance_ids=utterance_ids,
             metric="cer",
             char_align_flags=CALI_ON,
+            split_han=False,
         )
 
     def _evaluate(
@@ -88,8 +93,11 @@ class Evaluator:
         utterance_ids: Optional[List[str]],
         metric: str,
         char_align_flags: int,
+        split_han: bool,
     ) -> WerResult:
-        ref_trn, hyp_trn = _texts_to_trn(references, hypotheses, utterance_ids)
+        ref_trn, hyp_trn = _texts_to_trn(
+            references, hypotheses, utterance_ids, split_han=split_han
+        )
         options = ScliteOptions(
             id_type=IdType.SP,
             encoding="UTF-8",
@@ -111,8 +119,12 @@ class Evaluator:
         references: list[str],
         hypotheses: list[str],
         utterance_ids: list[str] | None = None,
+        *,
+        split_han: bool = True,
     ) -> EvaluationStream:
-        return self._iter_evaluate(references, hypotheses, utterance_ids, "wer", 0)
+        return self._iter_evaluate(
+            references, hypotheses, utterance_ids, "wer", 0, split_han=split_han
+        )
 
     def iter_cer(
         self,
@@ -121,12 +133,16 @@ class Evaluator:
         utterance_ids: list[str] | None = None,
     ) -> EvaluationStream:
         return self._iter_evaluate(
-            references, hypotheses, utterance_ids, "cer", CALI_ON
+            references, hypotheses, utterance_ids, "cer", CALI_ON, split_han=False
         )
 
-    def _iter_evaluate(self, references, hypotheses, utterance_ids, metric, flags):
+    def _iter_evaluate(
+        self, references, hypotheses, utterance_ids, metric, flags, *, split_han: bool
+    ):
         self._ensure_open()
-        ref, hyp = _texts_to_trn(references, hypotheses, utterance_ids)
+        ref, hyp = _texts_to_trn(
+            references, hypotheses, utterance_ids, split_han=split_han
+        )
         stream = self._client.iter_align_texts(
             ref,
             hyp,
@@ -147,9 +163,13 @@ def get_wer(
     references: List[str],
     hypotheses: List[str],
     utterance_ids: Optional[List[str]] = None,
+    *,
+    split_han: bool = True,
 ) -> WerResult:
     with Evaluator() as evaluator:
-        return evaluator.get_wer(references, hypotheses, utterance_ids)
+        return evaluator.get_wer(
+            references, hypotheses, utterance_ids, split_han=split_han
+        )
 
 
 def get_cer(
@@ -165,6 +185,8 @@ def _texts_to_trn(
     references: List[str],
     hypotheses: List[str],
     utterance_ids: Optional[List[str]],
+    *,
+    split_han: bool,
 ) -> tuple[str, str]:
     _validate_texts(references, "references")
     _validate_texts(hypotheses, "hypotheses")
@@ -180,8 +202,8 @@ def _texts_to_trn(
         zip_longest(references, hypotheses, fillvalue="")
     ):
         utterance_id = ids[index]
-        ref_trn.append(_to_trn_line(ref_line, utterance_id))
-        hyp_trn.append(_to_trn_line(hyp_line, utterance_id))
+        ref_trn.append(_to_trn_line(ref_line, utterance_id, split_han=split_han))
+        hyp_trn.append(_to_trn_line(hyp_line, utterance_id, split_han=split_han))
 
     return "\n".join(ref_trn) + "\n", "\n".join(hyp_trn) + "\n"
 
@@ -212,9 +234,19 @@ def _resolve_utterance_ids(
     return utterance_ids
 
 
-def _to_trn_line(text: str, utterance_id: str) -> str:
+def _to_trn_line(text: str, utterance_id: str, *, split_han: bool) -> str:
+    if split_han and not text.isascii():
+        text = "".join(
+            f" {char} " if _is_han_character(char) else char for char in text
+        )
     clean_text = " ".join(text.split())
     return f"{clean_text} ({utterance_id})" if clean_text else f"({utterance_id})"
+
+
+def _is_han_character(char: str) -> bool:
+    return char == "〇" or unicode_name(char, "").startswith(
+        ("CJK UNIFIED IDEOGRAPH-", "CJK COMPATIBILITY IDEOGRAPH-")
+    )
 
 
 def _convert_result(result: ScliteResult, metric: str) -> WerResult:
@@ -302,11 +334,17 @@ class EvaluationStream:
 
 
 def iter_wer(
-    references: list[str], hypotheses: list[str], utterance_ids: list[str] | None = None
+    references: list[str],
+    hypotheses: list[str],
+    utterance_ids: list[str] | None = None,
+    *,
+    split_han: bool = True,
 ) -> EvaluationStream:
     evaluator = Evaluator()
     try:
-        stream = evaluator.iter_wer(references, hypotheses, utterance_ids)
+        stream = evaluator.iter_wer(
+            references, hypotheses, utterance_ids, split_han=split_han
+        )
         stream._owner = evaluator
         return stream
     except BaseException:
